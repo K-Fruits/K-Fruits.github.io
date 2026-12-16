@@ -1,0 +1,10 @@
+{
+  "notice":"TEMPLATES ONLY. Replace values with verified records before copying into content.json. Never publish these as achievements.",
+  "publication":{"id":"unique-id","title":"Official article title","authors":"Official author list","year":2026,"journal":"Official journal name","volume":"","issue":"","pages":"","doi":"","url":"","roles":["first"],"category":"SCIE","field":"postharvest","keywords":["keyword"],"featured":false,"verified":false,"source":"Official DOI or publisher URL"},
+  "patent":{"title":{"en":"","ko":""},"inventors":"","applicationDate":"","applicationNumber":"","registrationDate":"","registrationNumber":"","country":"KR","status":"applied","field":"bioactives","url":"","verified":false},
+  "project":{"title":{"en":"","ko":""},"funder":{"en":"","ko":""},"period":"","institution":{"en":"","ko":""},"role":{"en":"","ko":""},"goal":{"en":"","ko":""},"description":{"en":"","ko":""},"outcomes":{"en":"","ko":""},"status":"ongoing","verified":false},
+  "awardOrActivity":{"title":{"en":"","ko":""},"date":"","description":{"en":"","ko":""},"url":"","verified":false},
+  "educationOrExperience":{"title":{"en":"","ko":""},"period":"","description":{"en":"","ko":""},"verified":false},
+  "galleryItem":{"src":"assets/your-image.webp","thumbnail":"assets/your-thumbnail.webp","type":"image","alt":{"en":"Descriptive alternative text","ko":"�̹��� ��ü ����"},"caption":{"en":"","ko":""},"verified":false},
+  "news":{"date":"2026-12-16","title":{"en":"","ko":""},"description":{"en":"","ko":""},"url":"","verified":false}
+}

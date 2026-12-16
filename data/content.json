@@ -1,0 +1,21 @@
+{
+  "profile": {
+    "name": {"en":"Minwoo Baek","ko":"��ο�"},
+    "degree": {"en":"Ph.D. in Horticulture","ko":"���йڻ� �� ������"},
+    "position": {"en":"Postdoctoral researcher","ko":"�ڻ��Ŀ�����"},
+    "affiliation": {"en":"","ko":""},
+    "tagline": {"en":"Understanding plants. Preserving quality. Exploring value.","ko":"�Ĺ��� �����ϰ�, ǰ���� ��Ű��, ���ο� ��ġ�� Ž���մϴ�."},
+    "intro": {"en":"My research connects horticultural science, postharvest physiology, and food science. I investigate how biological processes and measurable quality attributes can inform the preservation and use of plant resources.","ko":"������, ��Ȯ�Ļ�����, ��ǰ������ �����ϴ� ������ �����մϴ�. �Ĺ��� ������ ��ȭ�� ���� ������ ǰ�� Ư���� �м��Ͽ� �����깰�� ǰ�� ������ �Ĺ��ڿ��� Ȱ�� ���ɼ��� Ž���մϴ�."},
+    "vision": {"en":"Connecting physiological mechanisms with practical quality assessment and evidence-based applications of plant resources.","ko":"������ ������ ���ظ� �ǿ����� ǰ�� �򰡿� �����ϰ�, ������ �ٰſ� ����� �Ĺ��ڿ� Ȱ������ Ȯ���մϴ�."},
+    "portrait":"", "cv":"", "email":"", "heroVideo":"",
+    "links":{"Google Scholar":"","ORCID":"","ResearchGate":"","LinkedIn":""},
+    "education":[], "experience":[]
+  },
+  "research":[
+    {"id":"postharvest","title":{"en":"Postharvest physiology & quality","ko":"��Ȯ�Ļ��� �� ǰ�� ����"},"summary":{"en":"Investigating ripening, deastringency, and quality changes in horticultural crops.","ko":"�����깰�� ����, Ż�� �� ���� �� ǰ�� ��ȭ�� �����մϴ�."},"question":{"en":"How do postharvest treatments alter physiological processes and fruit quality?","ko":"��Ȯ �� ó���� ������ ������ ������ ǰ���� ��� ��ȭ��Ű�°�?"},"methods":{"en":"Quality analysis �� RNA-seq �� Cell-wall analysis �� Storage experiments","ko":"ǰ�� �м� �� RNA-seq �� ������ �м� �� ���� ����"},"direction":{"en":"Link physiological responses with measurable quality changes to inform postharvest management.","ko":"���� ������ ���� ������ ǰ�� ��ȭ�� �����Ͽ� ��Ȯ�İ����� �ٰŸ� �����մϴ�."},"image":"assets/plant.svg","alt":{"en":"Abstract botanical illustration; not a research photograph","ko":"�Ĺ��� ǥ���� �߻� ��ȭ��, ���� ���� ������ �ƴմϴ�."},"video":""},
+    {"id":"sensing","title":{"en":"Sensing & data-driven assessment","ko":"���� �� ������ ��� ǰ�� ��"},"summary":{"en":"Exploring spectral and multivariate approaches to assess horticultural product quality.","ko":"�б� �� �ٺ��� �м��� Ȱ���Ͽ� �����깰�� ǰ���� ���մϴ�."},"question":{"en":"Which measurable signals describe quality variation and support reliable assessment?","ko":"� ���� ��ȣ�� ǰ�� ���̸� �����ϰ� �ŷ��� �� �ִ� �򰡸� �����ϴ°�?"},"methods":{"en":"Vis/NIR spectroscopy �� Chemometrics �� Electronic sensing �� Multivariate analysis","ko":"Vis/NIR �б� �� ȭ�а跮�� �� ���� ���� �� �ٺ��� �м�"},"direction":{"en":"Develop interpretable assessments supported by appropriate validation.","ko":"������ ������ ����Ͽ� �ؼ� ������ ǰ�� �򰡷� ������ŵ�ϴ�."},"image":"assets/sensing.svg","alt":{"en":"Conceptual spectral curves; not experimental data","ko":"�б� ��� ���� ��ȭ��, ���� ���� �����Ͱ� �ƴմϴ�."},"video":""},
+    {"id":"bioactives","title":{"en":"Plant resources & bioactive materials","ko":"�Ĺ��ڿ� �� ��ɼ� ���̿�����"},"summary":{"en":"Characterizing plant-derived constituents and investigating biological activity in experimental models.","ko":"�Ĺ� ���� ������ �м��ϰ� ���� �𵨿��� ����Ȱ���� �����մϴ�."},"question":{"en":"How do composition and processing relate to biological activity and material quality?","ko":"���� ������ ������ ����Ȱ�� �� ���� ǰ���� ��� �����Ǵ°�?"},"methods":{"en":"LC-MS-based analysis �� Extraction �� In vitro assays �� Standardization","ko":"LC-MS ��� �м� �� ���� �� In vitro �� �� ǥ��ȭ"},"direction":{"en":"Connect compositional characterization, safety assessment, and reproducible biological evidence.","ko":"���� Ư��, ������ ��, ���� ������ ����Ȱ�� �ٰŸ� �����մϴ�."},"image":"assets/bioactives.svg","alt":{"en":"Abstract analytical illustration; not a measured molecular structure","ko":"�м� ������ �߻� ��ȭ��, ���� ���ڱ����� �ƴմϴ�."},"video":""}
+  ],
+  "publications":[], "patents":[], "projects":[], "awards":[], "activities":[], "gallery":[], "news":[],
+  "settings":{"url":"https://k-fruits.github.io/","updated":"2026-12-16"}
+}
