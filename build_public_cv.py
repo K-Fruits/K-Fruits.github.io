@@ -54,9 +54,14 @@ for x in d['projects']:
     p(x['period']+' | '+x['title']['en']);p('Role: '+x['role']['en']+'. Support: '+x['funder']['en'],'CVSmall')
 heading('Awards')
 for x in d['awards']:p(x['date']+' | '+x['title']['en'])
-heading('Published Patent Record')
+heading('Patents and Applications')
 for x in d['patents']:
-    p(x['title']['en']);p('Korea | Registration number '+x['registrationNumber']+' | Application '+x['applicationNumber'],'CVSmall');p(x['url'],'CVSmall')
+    p(x['title']['en'])
+    label='Korea | Application '+x['applicationNumber']
+    if x['registrationNumber']: label+=' | Registration '+x['registrationNumber']
+    p(label,'CVSmall')
+    if x.get('recordNote'): p(x['recordNote']['en'],'CVSmall')
+    if x['url']: p(x['url'],'CVSmall')
 heading('Academic Activities, Training & Scholarships')
 for x in sorted(d['activities'],key=lambda x:x['date'],reverse=True):
     p(x['date']+' | '+x['title']['en']);p(x['description']['en'],'CVSmall')

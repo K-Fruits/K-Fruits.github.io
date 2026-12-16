@@ -28,7 +28,7 @@
       "en": "Connecting physiological mechanisms with practical quality assessment and evidence-based applications of plant resources.",
       "ko": "생리적 기작의 이해를 실용적인 품질 평가와 연결하고, 과학적 근거에 기반한 식물자원 활용으로 확장합니다."
     },
-    "portrait": "",
+    "portrait": "assets/profile-minwoo-baek.jpg",
     "cv": "assets/cv-minwoo-baek.pdf",
     "email": "",
     "heroVideo": "",
@@ -985,6 +985,70 @@
   "patents": [
     {
       "title": {
+        "en": "Cultivation method of Bok Choy with increased glucosinolate component and antioxidant activity",
+        "ko": "글루코시놀레이트 성분 함량 및 항산화 효능이 증대된 청경채의 재배방법"
+      },
+      "inventors": "정천순; 백민우; 시멜레스 틸라훈 베트레",
+      "applicationDate": "2023-06-01",
+      "applicationNumber": "10-2023-0071129",
+      "registrationDate": "2026-06-05",
+      "registrationNumber": "10-2974617",
+      "country": "KR",
+      "status": "registered",
+      "field": "bioactives",
+      "url": "https://patents.google.com/patent/KR20240172594A/ko",
+      "verified": true
+    },
+    {
+      "title": {
+        "en": "Cultivation method of radish sprout with improved glucosinolate content and antioxidant activity",
+        "ko": "글루코시놀레이트 함량 및 항산화 활성이 증진된 무순 재배방법"
+      },
+      "inventors": "정천순; 백민우; 시멜레스 틸라훈 베트레; 이종환; 태수호; 장세민; 안기석",
+      "applicationDate": "2024-03-05",
+      "applicationNumber": "10-2024-0031425",
+      "registrationDate": "2026-05-22",
+      "registrationNumber": "10-2969237",
+      "country": "KR",
+      "status": "registered",
+      "field": "bioactives",
+      "url": "https://patents.google.com/patent/KR102969237B1/ko",
+      "verified": true
+    },
+    {
+      "title": {
+        "en": "Cultivation method of cherry tomato with increased GABA component",
+        "ko": "가바 성분 함량이 증대된 방울토마토의 재배방법"
+      },
+      "inventors": "정천순; 백민우; 시멜레스 틸라훈 베트레; 이종환; 태수호; 장세민",
+      "applicationDate": "2024-01-30",
+      "applicationNumber": "10-2024-0013711",
+      "registrationDate": "2026-05-19",
+      "registrationNumber": "10-2967409",
+      "country": "KR",
+      "status": "registered",
+      "field": "bioactives",
+      "url": "https://patents.google.com/patent/KR20250118410A/ko",
+      "verified": true
+    },
+    {
+      "title": {
+        "en": "Cultivation method of ginseng sprouts with increased ginsenoside content",
+        "ko": "진세노사이드 성분 함량이 증대된 새싹삼의 재배방법"
+      },
+      "inventors": "정천순; 백민우; 시멜레스 틸라훈 베트레",
+      "applicationDate": "2023-09-06",
+      "applicationNumber": "10-2023-0118528",
+      "registrationDate": "2025-12-10",
+      "registrationNumber": "10-2899171",
+      "country": "KR",
+      "status": "registered",
+      "field": "bioactives",
+      "url": "https://patents.google.com/patent/KR102899171B1/ko",
+      "verified": true
+    },
+    {
+      "title": {
         "en": "Cultivation method of tomato with increased GABA component and antioxidant activity",
         "ko": "GABA 성분 및 항산화 활성이 증가된 토마토의 재배방법"
       },
@@ -999,6 +1063,126 @@
       "url": "https://patents.google.com/patent/KR102877984B1/en",
       "verified": true,
       "source": "Published patent record KR102877984B1; publication date 2025-10-28"
+    },
+    {
+      "title": {
+        "en": "Composition for improving obesity-related chronic inflammation and insulin resistance containing Chamaecrista nomame extract as an active ingredient",
+        "ko": "차풀 추출물을 유효성분으로 포함하는 비만 관련 만성염증 및 인슐린 저항성 개선용 조성물"
+      },
+      "inventors": "",
+      "applicationDate": "2026",
+      "applicationNumber": "10-2026-0099706",
+      "registrationDate": "",
+      "registrationNumber": "",
+      "country": "KR",
+      "status": "applied",
+      "field": "bioactives",
+      "url": "",
+      "verified": true,
+      "recordNote": {
+        "en": "Application title and number as listed in the researcher-provided CV. Publication and current registration status have not been independently confirmed.",
+        "ko": "연구자 제공 CV 기준 출원명·출원번호입니다. 공개공보 및 현재 등록 여부는 별도 확인 전입니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Method for manufacturing a functional material for improving sarcopenic obesity using asparagus by-product extract",
+        "ko": "아스파라거스 부산물 추출물을 이용한 근감소성 비만 개선 기능성 소재의 제조방법"
+      },
+      "inventors": "",
+      "applicationDate": "2026",
+      "applicationNumber": "10-2026-0146307",
+      "registrationDate": "",
+      "registrationNumber": "",
+      "country": "KR",
+      "status": "applied",
+      "field": "bioactives",
+      "url": "",
+      "verified": true,
+      "recordNote": {
+        "en": "Application title and number as listed in the researcher-provided CV. Publication and current registration status have not been independently confirmed.",
+        "ko": "연구자 제공 CV 기준 출원명·출원번호입니다. 공개공보 및 현재 등록 여부는 별도 확인 전입니다."
+      }
+    },
+    {
+      "title": {
+        "en": "GABA conversion fermentation process using pear juice concentrate",
+        "ko": "배 농축액을 이용한 GABA 전환 발효공정"
+      },
+      "inventors": "",
+      "applicationDate": "2025",
+      "applicationNumber": "10-2025-0209790",
+      "registrationDate": "",
+      "registrationNumber": "",
+      "country": "KR",
+      "status": "applied",
+      "field": "bioactives",
+      "url": "",
+      "verified": true,
+      "recordNote": {
+        "en": "Application title and number as listed in the researcher-provided CV. Publication and current registration status have not been independently confirmed.",
+        "ko": "연구자 제공 CV 기준 출원명·출원번호입니다. 공개공보 및 현재 등록 여부는 별도 확인 전입니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Cherry tomatoes with improved sweetness and quality and method for producing the same",
+        "ko": "당도 및 품질이 향상된 방울토마토 및 그 제조방법"
+      },
+      "inventors": "",
+      "applicationDate": "2025",
+      "applicationNumber": "10-2025-0172121",
+      "registrationDate": "",
+      "registrationNumber": "",
+      "country": "KR",
+      "status": "applied",
+      "field": "bioactives",
+      "url": "",
+      "verified": true,
+      "recordNote": {
+        "en": "Application title and number as listed in the researcher-provided CV. Publication and current registration status have not been independently confirmed.",
+        "ko": "연구자 제공 CV 기준 출원명·출원번호입니다. 공개공보 및 현재 등록 여부는 별도 확인 전입니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Method for determining the degree of astringency removal in astringent persimmons through measurement of antioxidant activity",
+        "ko": "항산화 활성 측정을 통한 떫은감의 탈삽 정도 판정방법"
+      },
+      "inventors": "",
+      "applicationDate": "2025",
+      "applicationNumber": "10-2025-0025154",
+      "registrationDate": "",
+      "registrationNumber": "",
+      "country": "KR",
+      "status": "applied",
+      "field": "bioactives",
+      "url": "",
+      "verified": true,
+      "recordNote": {
+        "en": "Application title and number as listed in the researcher-provided CV. Publication and current registration status have not been independently confirmed.",
+        "ko": "연구자 제공 CV 기준 출원명·출원번호입니다. 공개공보 및 현재 등록 여부는 별도 확인 전입니다."
+      }
+    },
+    {
+      "title": {
+        "en": "After-ripening packaging material containing ethylene pockets",
+        "ko": "에틸렌포켓을 포함하는 후숙용 포장재"
+      },
+      "inventors": "정천순; 백민우",
+      "applicationDate": "2021-03-12",
+      "applicationNumber": "10-2021-0032907",
+      "registrationDate": "",
+      "registrationNumber": "",
+      "country": "KR",
+      "status": "historical",
+      "field": "bioactives",
+      "url": "https://patents.google.com/patent/KR20220128182A/ko",
+      "verified": true,
+      "recordNote": {
+        "en": "Published application record. Google Patents lists the status as Ceased; current official status requires confirmation.",
+        "ko": "공개된 과거 출원 이력입니다. Google Patents에는 Ceased로 표시되며 정확한 현재 상태는 공식 등록원부 확인이 필요합니다."
+      }
     }
   ],
   "projects": [
