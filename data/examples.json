@@ -5,6 +5,6 @@
   "project":{"title":{"en":"","ko":""},"funder":{"en":"","ko":""},"period":"","institution":{"en":"","ko":""},"role":{"en":"","ko":""},"goal":{"en":"","ko":""},"description":{"en":"","ko":""},"outcomes":{"en":"","ko":""},"status":"ongoing","verified":false},
   "awardOrActivity":{"title":{"en":"","ko":""},"date":"","description":{"en":"","ko":""},"url":"","verified":false},
   "educationOrExperience":{"title":{"en":"","ko":""},"period":"","description":{"en":"","ko":""},"verified":false},
-  "galleryItem":{"src":"assets/your-image.webp","thumbnail":"assets/your-thumbnail.webp","type":"image","alt":{"en":"Descriptive alternative text","ko":"�̹��� ��ü ����"},"caption":{"en":"","ko":""},"verified":false},
+  "galleryItem":{"src":"assets/your-image.webp","thumbnail":"assets/your-thumbnail.webp","type":"image","alt":{"en":"Descriptive alternative text","ko":"이미지 대체 설명"},"caption":{"en":"","ko":""},"verified":false},
   "news":{"date":"2026-12-16","title":{"en":"","ko":""},"description":{"en":"","ko":""},"url":"","verified":false}
 }
