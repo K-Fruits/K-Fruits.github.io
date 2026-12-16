@@ -1,21 +1,2386 @@
 {
   "profile": {
-    "name": {"en":"Minwoo Baek","ko":"백민우"},
-    "degree": {"en":"Ph.D. in Horticulture","ko":"농학박사 · 원예학"},
-    "position": {"en":"Postdoctoral researcher","ko":"박사후연구원"},
-    "affiliation": {"en":"","ko":""},
-    "tagline": {"en":"Understanding plants. Preserving quality. Exploring value.","ko":"식물을 이해하고, 품질을 지키며, 새로운 가치를 탐구합니다."},
-    "intro": {"en":"My research connects horticultural science, postharvest physiology, and food science. I investigate how biological processes and measurable quality attributes can inform the preservation and use of plant resources.","ko":"원예학, 수확후생리학, 식품과학을 연결하는 연구를 수행합니다. 식물의 생리적 변화와 측정 가능한 품질 특성을 분석하여 원예산물의 품질 유지와 식물자원의 활용 가능성을 탐구합니다."},
-    "vision": {"en":"Connecting physiological mechanisms with practical quality assessment and evidence-based applications of plant resources.","ko":"생리적 기작의 이해를 실용적인 품질 평가와 연결하고, 과학적 근거에 기반한 식물자원 활용으로 확장합니다."},
-    "portrait":"", "cv":"", "email":"", "heroVideo":"",
-    "links":{"Google Scholar":"","ORCID":"","ResearchGate":"","LinkedIn":""},
-    "education":[], "experience":[]
+    "name": {
+      "en": "Minwoo Baek",
+      "ko": "백민우"
+    },
+    "degree": {
+      "en": "Ph.D.",
+      "ko": "농학박사"
+    },
+    "position": {
+      "en": "Senior Researcher",
+      "ko": "선임연구원"
+    },
+    "affiliation": {
+      "en": "Agriculture and Life Sciences Research Institute, Kangwon National University",
+      "ko": "강원대학교 농업생명과학연구원"
+    },
+    "tagline": {
+      "en": "Understanding plants. Preserving quality. Exploring value.",
+      "ko": "식물을 이해하고, 품질을 지키며, 새로운 가치를 탐구합니다."
+    },
+    "intro": {
+      "en": "My research connects horticultural science, postharvest physiology, and food science. I investigate how biological processes and measurable quality attributes can inform the preservation and use of plant resources.",
+      "ko": "원예학, 수확후생리학, 식품과학을 연결하는 연구를 수행합니다. 식물의 생리적 변화와 측정 가능한 품질 특성을 분석하여 원예산물의 품질 유지와 식물자원의 활용 가능성을 탐구합니다."
+    },
+    "vision": {
+      "en": "Connecting physiological mechanisms with practical quality assessment and evidence-based applications of plant resources.",
+      "ko": "생리적 기작의 이해를 실용적인 품질 평가와 연결하고, 과학적 근거에 기반한 식물자원 활용으로 확장합니다."
+    },
+    "portrait": "",
+    "cv": "assets/cv-minwoo-baek.pdf",
+    "email": "",
+    "heroVideo": "",
+    "links": {
+      "Google Scholar": "",
+      "ORCID": "",
+      "ResearchGate": "",
+      "LinkedIn": ""
+    },
+    "education": [
+      {
+        "period": "2023.03–2026.02",
+        "title": {
+          "en": "Ph.D., Interdisciplinary Program in Smart Agriculture",
+          "ko": "박사 · 강원대학교 스마트농업융합학과"
+        },
+        "description": {
+          "en": "Kangwon National University. Dissertation: Comprehensive Study on Deastringency of Persimmons Under Carbon Dioxide and Ethylene Applications",
+          "ko": "강원대학교. 학위논문: Comprehensive Study on Deastringency of Persimmons Under Carbon Dioxide and Ethylene Applications"
+        },
+        "verified": true
+      },
+      {
+        "period": "2021.03–2023.02",
+        "title": {
+          "en": "M.Sc., Interdisciplinary Program in Smart Agriculture",
+          "ko": "석사 · 강원대학교 스마트농업융합학과"
+        },
+        "description": {
+          "en": "Kangwon National University. Thesis: Preharvest Methyl Jasmonate and Salicylic Acid Application Affect Antioxidant Activities, γ-Aminobutyric Acid (GABA) Content, and Postharvest Storability of ‘Kumato’ Tomato",
+          "ko": "강원대학교. 학위논문: Preharvest Methyl Jasmonate and Salicylic Acid Application Affect Antioxidant Activities, γ-Aminobutyric Acid (GABA) Content, and Postharvest Storability of ‘Kumato’ Tomato"
+        },
+        "verified": true
+      },
+      {
+        "period": "2015.03–2021.02",
+        "title": {
+          "en": "B.Sc., Horticultural Science; Food Science and Biotechnology",
+          "ko": "학사 · 강원대학교 원예학 및 식품생명공학 복수전공"
+        },
+        "description": {
+          "en": "Kangwon National University. Double major. Thesis: Preharvest Methyl Jasmonate Treatment Increased the Antioxidant Activity and Glucosinolate Contents of Hydroponically Grown Pak Choi",
+          "ko": "강원대학교 복수전공. 학위논문: Preharvest Methyl Jasmonate Treatment Increased the Antioxidant Activity and Glucosinolate Contents of Hydroponically Grown Pak Choi"
+        },
+        "verified": true
+      }
+    ],
+    "experience": [
+      {
+        "period": "Present / 현재",
+        "title": {
+          "en": "Senior Researcher, Kangwon National University",
+          "ko": "강원대학교 농업생명과학연구원 선임연구원"
+        },
+        "description": {
+          "en": "Agriculture and Life Sciences Research Institute",
+          "ko": "농업생명과학연구원"
+        },
+        "verified": true
+      },
+      {
+        "period": "2024.02.19–2025.02.20",
+        "title": {
+          "en": "Overseas research training, Washington State University",
+          "ko": "미국 워싱턴주립대학교 해외 연구연수"
+        },
+        "description": {
+          "en": "Tree Fruit Research & Extension Center (TFREC). BK21 FOUR overseas training support program.",
+          "ko": "Tree Fruit Research & Extension Center (TFREC). BK21 FOUR 해외연수 지원 프로그램."
+        },
+        "verified": true
+      }
+    ]
   },
-  "research":[
-    {"id":"postharvest","title":{"en":"Postharvest physiology & quality","ko":"수확후생리 및 품질 관리"},"summary":{"en":"Investigating ripening, deastringency, and quality changes in horticultural crops.","ko":"원예산물의 숙성, 탈삽 및 저장 중 품질 변화를 연구합니다."},"question":{"en":"How do postharvest treatments alter physiological processes and fruit quality?","ko":"수확 후 처리는 과실의 생리적 과정과 품질을 어떻게 변화시키는가?"},"methods":{"en":"Quality analysis · RNA-seq · Cell-wall analysis · Storage experiments","ko":"품질 분석 · RNA-seq · 세포벽 분석 · 저장 실험"},"direction":{"en":"Link physiological responses with measurable quality changes to inform postharvest management.","ko":"생리 반응과 측정 가능한 품질 변화를 연결하여 수확후관리의 근거를 마련합니다."},"image":"assets/plant.svg","alt":{"en":"Abstract botanical illustration; not a research photograph","ko":"식물을 표현한 추상 삽화로, 실제 연구 사진이 아닙니다."},"video":""},
-    {"id":"sensing","title":{"en":"Sensing & data-driven assessment","ko":"센싱 및 데이터 기반 품질 평가"},"summary":{"en":"Exploring spectral and multivariate approaches to assess horticultural product quality.","ko":"분광 및 다변량 분석을 활용하여 원예산물의 품질을 평가합니다."},"question":{"en":"Which measurable signals describe quality variation and support reliable assessment?","ko":"어떤 측정 신호가 품질 변이를 설명하고 신뢰할 수 있는 평가를 지원하는가?"},"methods":{"en":"Vis/NIR spectroscopy · Chemometrics · Electronic sensing · Multivariate analysis","ko":"Vis/NIR 분광 · 화학계량학 · 전자 센싱 · 다변량 분석"},"direction":{"en":"Develop interpretable assessments supported by appropriate validation.","ko":"적절한 검증에 기반하여 해석 가능한 품질 평가로 발전시킵니다."},"image":"assets/sensing.svg","alt":{"en":"Conceptual spectral curves; not experimental data","ko":"분광 곡선의 개념 삽화로, 실제 실험 데이터가 아닙니다."},"video":""},
-    {"id":"bioactives","title":{"en":"Plant resources & bioactive materials","ko":"식물자원 및 기능성 바이오소재"},"summary":{"en":"Characterizing plant-derived constituents and investigating biological activity in experimental models.","ko":"식물 유래 성분을 분석하고 실험 모델에서 생리활성을 연구합니다."},"question":{"en":"How do composition and processing relate to biological activity and material quality?","ko":"성분 조성과 가공은 생리활성 및 소재 품질과 어떻게 연관되는가?"},"methods":{"en":"LC-MS-based analysis · Extraction · In vitro assays · Standardization","ko":"LC-MS 기반 분석 · 추출 · In vitro 평가 · 표준화"},"direction":{"en":"Connect compositional characterization, safety assessment, and reproducible biological evidence.","ko":"성분 특성, 안전성 평가, 재현 가능한 생리활성 근거를 연결합니다."},"image":"assets/bioactives.svg","alt":{"en":"Abstract analytical illustration; not a measured molecular structure","ko":"분석 연구의 추상 삽화로, 실측 분자구조가 아닙니다."},"video":""}
+  "research": [
+    {
+      "id": "postharvest",
+      "title": {
+        "en": "Postharvest physiology & quality",
+        "ko": "수확후생리 및 품질 관리"
+      },
+      "summary": {
+        "en": "Investigating ripening, deastringency, and quality changes in horticultural crops.",
+        "ko": "원예산물의 숙성, 탈삽 및 저장 중 품질 변화를 연구합니다."
+      },
+      "question": {
+        "en": "How do postharvest treatments alter physiological processes and fruit quality?",
+        "ko": "수확 후 처리는 과실의 생리적 과정과 품질을 어떻게 변화시키는가?"
+      },
+      "methods": {
+        "en": "Quality analysis · RNA-seq · Cell-wall analysis · Storage experiments",
+        "ko": "품질 분석 · RNA-seq · 세포벽 분석 · 저장 실험"
+      },
+      "direction": {
+        "en": "Link physiological responses with measurable quality changes to inform postharvest management.",
+        "ko": "생리 반응과 측정 가능한 품질 변화를 연결하여 수확후관리의 근거를 마련합니다."
+      },
+      "image": "assets/plant.svg",
+      "alt": {
+        "en": "Abstract botanical illustration; not a research photograph",
+        "ko": "식물을 표현한 추상 삽화로, 실제 연구 사진이 아닙니다."
+      },
+      "video": ""
+    },
+    {
+      "id": "sensing",
+      "title": {
+        "en": "Sensing & data-driven assessment",
+        "ko": "센싱 및 데이터 기반 품질 평가"
+      },
+      "summary": {
+        "en": "Exploring spectral and multivariate approaches to assess horticultural product quality.",
+        "ko": "분광 및 다변량 분석을 활용하여 원예산물의 품질을 평가합니다."
+      },
+      "question": {
+        "en": "Which measurable signals describe quality variation and support reliable assessment?",
+        "ko": "어떤 측정 신호가 품질 변이를 설명하고 신뢰할 수 있는 평가를 지원하는가?"
+      },
+      "methods": {
+        "en": "Vis/NIR spectroscopy · Chemometrics · Electronic sensing · Multivariate analysis",
+        "ko": "Vis/NIR 분광 · 화학계량학 · 전자 센싱 · 다변량 분석"
+      },
+      "direction": {
+        "en": "Develop interpretable assessments supported by appropriate validation.",
+        "ko": "적절한 검증에 기반하여 해석 가능한 품질 평가로 발전시킵니다."
+      },
+      "image": "assets/sensing.svg",
+      "alt": {
+        "en": "Conceptual spectral curves; not experimental data",
+        "ko": "분광 곡선의 개념 삽화로, 실제 실험 데이터가 아닙니다."
+      },
+      "video": ""
+    },
+    {
+      "id": "bioactives",
+      "title": {
+        "en": "Plant resources & bioactive materials",
+        "ko": "식물자원 및 기능성 바이오소재"
+      },
+      "summary": {
+        "en": "Characterizing plant-derived constituents and investigating biological activity in experimental models.",
+        "ko": "식물 유래 성분을 분석하고 실험 모델에서 생리활성을 연구합니다."
+      },
+      "question": {
+        "en": "How do composition and processing relate to biological activity and material quality?",
+        "ko": "성분 조성과 가공은 생리활성 및 소재 품질과 어떻게 연관되는가?"
+      },
+      "methods": {
+        "en": "LC-MS-based analysis · Extraction · In vitro assays · Standardization",
+        "ko": "LC-MS 기반 분석 · 추출 · In vitro 평가 · 표준화"
+      },
+      "direction": {
+        "en": "Connect compositional characterization, safety assessment, and reproducible biological evidence.",
+        "ko": "성분 특성, 안전성 평가, 재현 가능한 생리활성 근거를 연결합니다."
+      },
+      "image": "assets/bioactives.svg",
+      "alt": {
+        "en": "Abstract analytical illustration; not a measured molecular structure",
+        "ko": "분석 연구의 추상 삽화로, 실측 분자구조가 아닙니다."
+      },
+      "video": ""
+    }
   ],
-  "publications":[], "patents":[], "projects":[], "awards":[], "activities":[], "gallery":[], "news":[],
-  "settings":{"url":"https://k-fruits.github.io/","updated":"2026-12-16"}
+  "publications": [
+    {
+      "id": "cv-1",
+      "title": "1-MCP and high-CO2 treatments modulate flavor metabolic responses to post-storage short-term warming in ‘Madoka’ peach",
+      "authors": "Park DS, Lee JH, Baek MW, Chang SM, Lee JH, Tae SH, Jeong MJ, Tilahun S, Jeong CS",
+      "year": 2026,
+      "journal": "Scientia Horticulturae",
+      "volume": "368",
+      "issue": "",
+      "pages": "115230",
+      "doi": "10.1016/j.scienta.2026.115230",
+      "url": "https://doi.org/10.1016/j.scienta.2026.115230",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-2",
+      "title": "Anti-Inflammatory, anti-obesity, and insulin-sensitizing effects of Chamaecrista nomame (Siebold) H. Ohashi extract in cellular models, including TNF-α-induced adipocyte dysfunction",
+      "authors": "Kim MH, Im JH, Fu X, Lim JS, Park JW, Baek MW, Lee OH",
+      "year": 2026,
+      "journal": "Foods",
+      "volume": "15",
+      "issue": "11",
+      "pages": "1858",
+      "doi": "10.3390/foods15111858",
+      "url": "https://doi.org/10.3390/foods15111858",
+      "roles": [
+        "corresponding"
+      ],
+      "category": "",
+      "field": "bioactives",
+      "keywords": [],
+      "featured": true,
+      "verified": true,
+      "verification": "publisher",
+      "source": "https://www.mdpi.com/2304-8158/15/11/1858"
+    },
+    {
+      "id": "cv-3",
+      "title": "Phytochemical characterization and bioactivity of Chamaecrista nomame (Siebold) H. Ohashi: bridging korean ethnic food tradition and modern functional science",
+      "authors": "Kim MH, Im JH, Fu X, Lim JS, Park JW, Wei S, Fu X, Baek MW, Lee OH",
+      "year": 2026,
+      "journal": "Journal of Ethnic Foods",
+      "volume": "13",
+      "issue": "",
+      "pages": "9",
+      "doi": "10.1186/s42779-026-00310-z",
+      "url": "https://doi.org/10.1186/s42779-026-00310-z",
+      "roles": [
+        "corresponding"
+      ],
+      "category": "",
+      "field": "bioactives",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "publisher",
+      "source": "https://link.springer.com/article/10.1186/s42779-026-00310-z"
+    },
+    {
+      "id": "cv-4",
+      "title": "Combined immune-stimulatory effects of HemoHIM and Hwaljingigo treatment in RAW 264.7 macrophages",
+      "authors": "Kim MH, Im JH, Fu X, Lim JS, Park JW, Baek MW, Choi SI, Lee DS, La IJ, Lee OH",
+      "year": 2026,
+      "journal": "Applied Sciences",
+      "volume": "16",
+      "issue": "9",
+      "pages": "4151",
+      "doi": "10.3390/app16094151",
+      "url": "https://doi.org/10.3390/app16094151",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "bioactives",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "publisher",
+      "source": "https://www.mdpi.com/2076-3417/16/9/4151"
+    },
+    {
+      "id": "cv-5",
+      "title": "1-Methylcyclopropene maintains quality, secondary metabolites and antioxidant capacity of red-fleshed kiwifruits during cold storage",
+      "authors": "Tilahun S, Baek JM, Baek MW, Park DS, Chang SM, Lee JH, Lee JH, Jeong CS",
+      "year": 2026,
+      "journal": "Scientia Horticulturae",
+      "volume": "361",
+      "issue": "",
+      "pages": "114822",
+      "doi": "10.1016/j.scienta.2026.114822",
+      "url": "https://doi.org/10.1016/j.scienta.2026.114822",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-6",
+      "title": "Prediction of ripening stage and key physicochemical quality parameters in red-fleshed kiwifruits using VNIR Spectroscopy",
+      "authors": "Baek JM, Baek MW, Tilahun S, Lee JH, Chang SM, Lee JH, Park DS, Jeong CS",
+      "year": 2026,
+      "journal": "Journal of Agricultural, Life and Environmental Sciences",
+      "volume": "38",
+      "issue": "",
+      "pages": "",
+      "doi": "10.22698/jales.20260006",
+      "url": "https://doi.org/10.22698/jales.20260006",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "sensing",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-7",
+      "title": "Growth and yield response of Okra to NPS fertilizer rates and plant density in Jimma, southwestern Ethiopia",
+      "authors": "Tang LJ, Nebiyu A., Barnabas J, Baek MW, Tilahun S, ,Belew, D",
+      "year": 2025,
+      "journal": "Journal of Agricultural, Life and Environmental Sciences",
+      "volume": "37",
+      "issue": "",
+      "pages": "",
+      "doi": "10.22698/jales.20250032",
+      "url": "https://doi.org/10.22698/jales.20250032",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-8",
+      "title": "Advances in kiwifruit postharvest management: Convergence of physiological insights, omics, and nondestructive technologies",
+      "authors": "Tilahun S, Baek MW, Baek JM, Choi HR, Park DS, Jeong CS",
+      "year": 2026,
+      "journal": "Current Issues in Molecular Biology",
+      "volume": "48",
+      "issue": "1",
+      "pages": "9",
+      "doi": "10.3390/cimb48010009",
+      "url": "https://doi.org/10.3390/cimb48010009",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "publisher",
+      "source": "https://www.mdpi.com/1467-3045/48/1/9"
+    },
+    {
+      "id": "cv-9",
+      "title": "Vacuum infusion of high-intensity sweeteners enhances quality attributes of cherry tomato",
+      "authors": "Baek MW, Chang SM, Lee JH, Lee JH, Ko AY, Choi JI, Kim MJ, Tilahun S, Jeong CS",
+      "year": 2025,
+      "journal": "Horticulturae",
+      "volume": "11",
+      "issue": "12",
+      "pages": "1503",
+      "doi": "10.3390/horticulturae11121503",
+      "url": "https://doi.org/10.3390/horticulturae11121503",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "publisher",
+      "source": "https://www.mdpi.com/2311-7524/11/12/1503"
+    },
+    {
+      "id": "cv-10",
+      "title": "Changes in quality and volatile compounds of ‘ready to eat’ kiwifruit with transcriptome insights",
+      "authors": "Park DS, Baek MW, Tilahun S, Tae SH, Chang SM, Lee JH, Baek JM, Mo CY, Jeong CS",
+      "year": 2025,
+      "journal": "International Journal of Fruit Science",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1080/15538362.2025.2599871",
+      "url": "https://doi.org/10.1080/15538362.2025.2599871",
+      "roles": [],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-11",
+      "title": "Targeted metabolites and antioxidant activities of ‘Cheongdo-Bansi’ and ‘Daebong’ persimmons at harvest and in response to CO2 and ethylene treatments for deastringency",
+      "authors": "Baek MW, Tilahun S, Park DS, Tae SH, Chang SM, Hong JS, Jeong CS",
+      "year": 2025,
+      "journal": "LWT-Food Science and Technology",
+      "volume": "",
+      "issue": "",
+      "pages": "118539",
+      "doi": "10.1016/j.lwt.2025.118539",
+      "url": "https://doi.org/10.1016/j.lwt.2025.118539",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": true,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-12",
+      "title": "Differential responses of cherry tomato cultivars to preharvest methyl jasmonate across harvest cycles: Impacts on antioxidants, amino acids, and GABA",
+      "authors": "Tilahun S, Baek MW, Tae SH, Yeo CE, Chang SM, Lee JH, Park DS, Jeong CS",
+      "year": 2025,
+      "journal": "Scientia Horticulturae",
+      "volume": "351",
+      "issue": "",
+      "pages": "114397",
+      "doi": "10.1016/j.scienta.2025.114397",
+      "url": "https://doi.org/10.1016/j.scienta.2025.114397",
+      "roles": [],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-13",
+      "title": "Distinct transcriptomic profile underlying high CO2 and ethylene induced deastringency in ‘Daebong’ persimmon fruit",
+      "authors": "Baek MW, Chang SM, Park DS, Tilahun S, Jeong CS",
+      "year": 2025,
+      "journal": "Current Issues in Molecular Biology",
+      "volume": "47",
+      "issue": "9",
+      "pages": "689",
+      "doi": "10.3390/cimb47090689",
+      "url": "https://doi.org/10.3390/cimb47090689",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": true,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-14",
+      "title": "Prediction of chilling injury and key indicator parameters in sweet potatoes using VNIR spectroscopy",
+      "authors": "Lee JH, Park DS, Tae SH, Chang SM, Baek MW, Tilahun S, Jeong CS",
+      "year": 2025,
+      "journal": "Postharvest Biology and Technology",
+      "volume": "222",
+      "issue": "",
+      "pages": "113389",
+      "doi": "10.1016/j.postharvbio.2025.113389",
+      "url": "https://doi.org/10.1016/j.postharvbio.2025.113389",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "sensing",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-15",
+      "title": "Effect of preharvest methyl jasmonate treatment on the minerals profile, metabolites, and antioxidant activities of ponytail and cherry radish cultivars",
+      "authors": "Tilahun S, Baek MW, An KS, Lee JH, Tae SH, Choi HR, Park DS, Jeong CS",
+      "year": 2024,
+      "journal": "Plant Stress",
+      "volume": "13",
+      "issue": "",
+      "pages": "100531",
+      "doi": "10.1016/j.stress.2024.100531",
+      "url": "https://doi.org/10.1016/j.stress.2024.100531",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "bioactives",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-16",
+      "title": "Antioxidant profile, amino acids composition, and physicochemical characteristics of cherry tomatoes are associated with their color",
+      "authors": "Baek MW, Lee JH, Yeo CE, Tae SH, Chang SM, Choi HR, Park DS, Tilahun S, Jeong CS",
+      "year": 2024,
+      "journal": "Antioxidants",
+      "volume": "13",
+      "issue": "",
+      "pages": "785",
+      "doi": "10.3390/antiox13070785",
+      "url": "https://doi.org/10.3390/antiox13070785",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "bioactives",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-17",
+      "title": "Preharvest methyl jasmonate treatment affects the mineral profile, metabolites and antioxidant capacity of radish microgreens produced without substrate",
+      "authors": "Tilahun S, Baek MW, KS An, Choi HR, Lee JH, Tae SH, Park DS, Hong JS, Jeong CS",
+      "year": 2024,
+      "journal": "Foods",
+      "volume": "13",
+      "issue": "",
+      "pages": "789",
+      "doi": "10.3390/foods13050789",
+      "url": "https://doi.org/10.3390/foods13050789",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "bioactives",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-18",
+      "title": "Prediction of tannin content and quality parameters in astringent persimmons from visible and near-infrared spectroscopy",
+      "authors": "Baek MW, Choi HR, IG Hwang, Tilahun S, Jeong CS",
+      "year": 2023,
+      "journal": "Frontiers in Plant Science",
+      "volume": "14",
+      "issue": "",
+      "pages": "1260644",
+      "doi": "10.3389/fpls.2023.1260644",
+      "url": "https://doi.org/10.3389/fpls.2023.1260644",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "sensing",
+      "keywords": [],
+      "featured": true,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-19",
+      "title": "Radish microgreens produced without substrate in a vertical multi-layered growing unit are rich in nutritional metabolites",
+      "authors": "Tilahun S, Baek MW, KS An, Choi HR, Lee JH, Hong JS, Jeong CS",
+      "year": 2023,
+      "journal": "Frontiers in Plant Science",
+      "volume": "14",
+      "issue": "",
+      "pages": "1236055",
+      "doi": "10.3389/fpls.2023.1236055",
+      "url": "https://doi.org/10.3389/fpls.2023.1236055",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "bioactives",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "publisher",
+      "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1236055/full"
+    },
+    {
+      "id": "cv-20",
+      "title": "Preharvest methyl jasmonate and salicylic acid treatments improve the nutritional qualities and postharvest storability of tomato",
+      "authors": "Baek MW, Choi HR, Lee HC, Lee JH, Lee OH, Hong JS, Jeong CS, Tilahun S",
+      "year": 2023,
+      "journal": "Scientia Horticulturae",
+      "volume": "321",
+      "issue": "",
+      "pages": "112332",
+      "doi": "10.1016/j.scienta.2023.112332",
+      "url": "https://doi.org/10.1016/j.scienta.2023.112332",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": true,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-21",
+      "title": "Comparative Transcriptome Analysis of Softening and Ripening-Related Genes in Kiwifruit Cultivars Treated with Ethylene",
+      "authors": "Choi HR, Baek MW, Jeong CS, Tilahun S",
+      "year": 2022,
+      "journal": "Current Issues in Molecular Biology",
+      "volume": "44",
+      "issue": "6",
+      "pages": "2593-2613",
+      "doi": "10.3390/cimb44060177",
+      "url": "https://doi.org/10.3390/cimb44060177",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-22",
+      "title": "Prestorage High CO2 and 1-MCP Treatment Reduce Chilling Injury, Prolong Storability, and Maintain Sensory Qualities and Antioxidant Activities of “Madoka” Peach Fruit",
+      "authors": "Tilahun S, Jeong MJ, Choi HR, Baek MW, Hong JS, Jeong CS",
+      "year": 2022,
+      "journal": "Frontiers in Nutrition",
+      "volume": "9",
+      "issue": "",
+      "pages": "903352",
+      "doi": "10.3389/fnut.2022.903352",
+      "url": "https://doi.org/10.3389/fnut.2022.903352",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-23",
+      "title": "Long-term cold storage affects metabolites, antioxidant activities, and ripening and stress-related genes of kiwifruit cultivars",
+      "authors": "Choi HR, Baek MW, Tilahun S, Jeong CS",
+      "year": 2022,
+      "journal": "Postharvest Biology and Technology",
+      "volume": "189",
+      "issue": "",
+      "pages": "111912",
+      "doi": "10.1016/j.postharvbio.2022.111912",
+      "url": "https://doi.org/10.1016/j.postharvbio.2022.111912",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-24",
+      "title": "Changes in metabolites and antioxidant activities of green ‘Hayward’ and gold ‘Haegeum’ kiwifruits during ripening with ethylene treatment",
+      "authors": "Choi HR, Baek MW, Lee HC, Jeong CS, Tilahun S",
+      "year": 2022,
+      "journal": "Food Chemistry",
+      "volume": "384",
+      "issue": "",
+      "pages": "132490",
+      "doi": "10.1016/j.foodchem.2022.132490",
+      "url": "https://doi.org/10.1016/j.foodchem.2022.132490",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-25",
+      "title": "Preharvest Treatment of Methyl Jasmonate and Salicylic Acid Increase the Yield, Antioxidant Activity and GABA Content of Tomato",
+      "authors": "Baek MW, Choi HR, Jae LY, Kang HM, Lee OH, Jeong CS, Tilahun S",
+      "year": 2021,
+      "journal": "Agronomy",
+      "volume": "11",
+      "issue": "",
+      "pages": "2293",
+      "doi": "10.3390/agronomy11112293",
+      "url": "https://doi.org/10.3390/agronomy11112293",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-26",
+      "title": "Modified atmosphere packaging combined with CO2 and 1-methylcyclopropene prolong the storability and maintain antioxidant properties of cherry tomato",
+      "authors": "Tilahun S, Lee YM, Choi HR, Baek MW, Lee JS, Park DS, Kang HM, Jeong CS",
+      "year": 2021,
+      "journal": "Scientia Horticulturae",
+      "volume": "288",
+      "issue": "",
+      "pages": "110401",
+      "doi": "10.1016/j.scienta.2021.110401",
+      "url": "https://doi.org/10.1016/j.scienta.2021.110401",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-27",
+      "title": "Ethylene treatment and storage temperature affect ripening quality of kiwifruit cultivars",
+      "authors": "Choi HR, Hyok K, Tilahun S, Baek MW, Lee HC, Park DS, An KS, Jeong CS",
+      "year": 2021,
+      "journal": "Journal of Agricultural, Life and Environmental Sciences",
+      "volume": "33",
+      "issue": "",
+      "pages": "114-124",
+      "doi": "10.22698/jales.20210011",
+      "url": "https://doi.org/10.22698/jales.20210011",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-28",
+      "title": "Antioxidant Properties, γ-Aminobutyric Acid (GABA) Content, and Physicochemical Characteristics of Tomato Cultivars",
+      "authors": "Tilahun S, Choi HR, Baek MW, Lee HC, Kwak KW, Park DS, Solomon T, Jeong CS",
+      "year": 2021,
+      "journal": "Agronomy",
+      "volume": "11",
+      "issue": "",
+      "pages": "1204",
+      "doi": "10.3390/agronomy11061204",
+      "url": "https://doi.org/10.3390/agronomy11061204",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-29",
+      "title": "Transcriptome Analysis of Pre-Storage 1-MCP and High CO2-Treated ‘Madoka’ Peach Fruit Explains the Reduction in Chilling Injury and Improvement of Storage Period by Delaying Ripening",
+      "authors": "Choi HR, Jeong MJ, Baek MW, Choi JH, Lee HC, Jeong CS, Tilahun S",
+      "year": 2021,
+      "journal": "International Journal of Molecular Sciences",
+      "volume": "22",
+      "issue": "",
+      "pages": "4437",
+      "doi": "10.3390/ijms22094437",
+      "url": "https://doi.org/10.3390/ijms22094437",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-30",
+      "title": "Preharvest Methyl Jasmonate Treatment Increased the Antioxidant Activity and Glucosinolate Contents of Hydroponically Grown Pak Choi",
+      "authors": "Baek MW, Choi HR, Solomon T, Jeong CS, Lee OH, Tilahun S",
+      "year": 2021,
+      "journal": "Antioxidants",
+      "volume": "10",
+      "issue": "",
+      "pages": "131",
+      "doi": "10.3390/antiox10010131",
+      "url": "https://doi.org/10.3390/antiox10010131",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "bioactives",
+      "keywords": [],
+      "featured": true,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-31",
+      "title": "Effects of Packaging Films on Fruit Quality and Storability of “Kumsil” and “Kingsberry” Strawberries during Modified Atmosphere Storage",
+      "authors": "Baek MW, Tilahun S, Choi HR, Lee JS, Jeong CS",
+      "year": 2021,
+      "journal": "Journal of Agricultural, Life and Environmental Sciences",
+      "volume": "",
+      "issue": "",
+      "pages": "53–59",
+      "doi": "10.22698/jales.20210005",
+      "url": "https://doi.org/10.22698/jales.20210005",
+      "roles": [
+        "first"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-32",
+      "title": "Anti-obesty Effect of Tomato Power Supplementation on the High-fat Diet-induced Obesity in Mice",
+      "authors": "Kim HJ, Jang A, Lee HC, Baek MW, Jeong CS",
+      "year": 2021,
+      "journal": "Annals of Animal Resources Sciences",
+      "volume": "32",
+      "issue": "3",
+      "pages": "66~79",
+      "doi": "10.12718/AARS.2021.32.3.66",
+      "url": "https://doi.org/10.12718/AARS.2021.32.3.66",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "bioactives",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-33",
+      "title": "Indices for the assessment of glycoalkaloids in potato tubers based on surface color and chlorophyll content",
+      "authors": "Tilahun S, An HS, Solomon T, Baek MW, Choi HR, Lee HC, Jeong CS",
+      "year": 2020,
+      "journal": "Horticulturae",
+      "volume": "6",
+      "issue": "",
+      "pages": "107",
+      "doi": "10.3390/horticulturae6040107",
+      "url": "https://doi.org/10.3390/horticulturae6040107",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-34",
+      "title": "Prediction of α-solanine and α-chaconine in potato tubers from Hunter color values and VIS/NIR spectra",
+      "authors": "Tilahun S, An HS, Hwang IG, Choi JH, Baek MW, Choi HR, Park DS, Jeong CS",
+      "year": 2020,
+      "journal": "Journal of Food Quality",
+      "volume": "",
+      "issue": "",
+      "pages": "8884219",
+      "doi": "10.1155/2020/8884219",
+      "url": "https://doi.org/10.1155/2020/8884219",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "sensing",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-35",
+      "title": "Ripening quality of kiwifruit cultivars is affected by harvest time",
+      "authors": "Tilahun S, Choi HR, Lee YM, Choi JH, Baek MW, Hyok K, Park SM, Park DS, Jeong CS",
+      "year": 2020,
+      "journal": "Scientia Horticulturae",
+      "volume": "261",
+      "issue": "",
+      "pages": "108936",
+      "doi": "10.1016/j.scienta.2019.108936",
+      "url": "https://doi.org/10.1016/j.scienta.2019.108936",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    },
+    {
+      "id": "cv-36",
+      "title": "Harvest time affects quality and storability of kiwifruit (Actinidia spp.) cultivars during long-term cool storage",
+      "authors": "Choi HR, Tilahun S, Park DS, Lee YM, Choi JH, Baek MW, Jeong CS",
+      "year": 2019,
+      "journal": "Scientia Horticulturae",
+      "volume": "256",
+      "issue": "",
+      "pages": "108523",
+      "doi": "10.1016/j.scienta.2019.05.050",
+      "url": "https://doi.org/10.1016/j.scienta.2019.05.050",
+      "roles": [
+        "coauthor"
+      ],
+      "category": "",
+      "field": "postharvest",
+      "keywords": [],
+      "featured": false,
+      "verified": true,
+      "verification": "CV",
+      "source": "Researcher-provided CV, 2026-11-23"
+    }
+  ],
+  "patents": [
+    {
+      "title": {
+        "en": "Cultivation method of tomato with increased GABA component and antioxidant activity",
+        "ko": "GABA 성분 및 항산화 활성이 증가된 토마토의 재배방법"
+      },
+      "inventors": "정천순; 시멜레스 틸라훈 베트레; 백민우",
+      "applicationDate": "2023-03-10",
+      "applicationNumber": "10-2023-0031998",
+      "registrationDate": "",
+      "registrationNumber": "10-2877984",
+      "country": "KR",
+      "status": "registered",
+      "field": "bioactives",
+      "url": "https://patents.google.com/patent/KR102877984B1/en",
+      "verified": true,
+      "source": "Published patent record KR102877984B1; publication date 2025-10-28"
+    }
+  ],
+  "projects": [
+    {
+      "title": {
+        "en": "Review of the Usefulness of Improving Metabolic Diseases for the Sustainable Utilization of Medicinal Plant Resources",
+        "ko": "약용식물자원의 지속 가능한 활용을 위한 대사질환 개선 유용성 검토"
+      },
+      "funder": {
+        "en": "National Institute of Food and Drug Safety Evaluation",
+        "ko": "National Institute of Food and Drug Safety Evaluation"
+      },
+      "period": "2026",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "listed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Optimization Study of Fermented Turmeric Extract (Curcumin)",
+        "ko": "발효 강황 추출물(커큐민) 최적화 연구"
+      },
+      "funder": {
+        "en": "Atomyorot Co., Ltd and NSTBio Co., Ltd",
+        "ko": "Atomyorot Co., Ltd and NSTBio Co., Ltd"
+      },
+      "period": "2026–2027",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "listed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Verification of the Immune-Enhancing Synergistic Effects of Fermented Noni and Hemohim",
+        "ko": "발효 노니와 HemoHIM의 면역 증진 상승효과 검증"
+      },
+      "funder": {
+        "en": "Atomyorot Co., Ltd and NSTBio Co., Ltd",
+        "ko": "Atomyorot Co., Ltd and NSTBio Co., Ltd"
+      },
+      "period": "2026–2027",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "listed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Evaluation of Quality Changes and Shelf Stability of Wax Gourd (Benincasa hispida) During Postharvest Storage",
+        "ko": "동아의 수확 후 저장 중 품질 변화 및 저장 안정성 평가"
+      },
+      "funder": {
+        "en": "Haram Co., Ltd",
+        "ko": "Haram Co., Ltd"
+      },
+      "period": "2026–2027",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "listed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Component Analysis and Functional Evaluation of Fermented Noni Leaves by Process",
+        "ko": "공정별 발효 노니잎 성분 분석 및 기능성 평가"
+      },
+      "funder": {
+        "en": "NSTBio Co., Ltd",
+        "ko": "NSTBio Co., Ltd"
+      },
+      "period": "2026–2027",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "listed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Evaluation of the Immune-Enhancing Effects of Fermented Noni Extract",
+        "ko": "발효 노니 추출물의 면역 증진 효과 평가"
+      },
+      "funder": {
+        "en": "Atomyorot Co., Ltd and NSTBio Co., Ltd",
+        "ko": "Atomyorot Co., Ltd and NSTBio Co., Ltd"
+      },
+      "period": "2026",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "listed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Functional materials based on upcycling of domestic rice by-products Proven effectiveness of strength improvement for export-oriented products",
+        "ko": "국내 쌀 부산물 업사이클링 기능성 소재의 수출 지향 제품 근력 개선 효능 검증"
+      },
+      "funder": {
+        "en": "2026 Collaborative R&BD Program of the Food Industry Promotional Agency of Korea",
+        "ko": "2026 Collaborative R&BD Program of the Food Industry Promotional Agency of Korea"
+      },
+      "period": "2026",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "listed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Development of digital-based non-destructive astringency removal prediction and technologies in persimmons",
+        "ko": "디지털 기반 감의 비파괴 탈삽 예측 및 기술 개발"
+      },
+      "funder": {
+        "en": "National Research Foundation (NRF) of Korea",
+        "ko": "National Research Foundation (NRF) of Korea"
+      },
+      "period": "2023–2025",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Development of highly functional tomato production technology containing GABA and stevia",
+        "ko": "GABA 및 스테비아 함유 고기능성 토마토 생산 기술 개발"
+      },
+      "funder": {
+        "en": "National Research Foundation (NRF) of Korea",
+        "ko": "National Research Foundation (NRF) of Korea"
+      },
+      "period": "2023–2024",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "The development of AI-based fresh fruit and vegetable quality determination technology",
+        "ko": "AI 기반 신선 청과물 품질 판정 기술 개발"
+      },
+      "funder": {
+        "en": "Rural Development Administration (RDA)",
+        "ko": "Rural Development Administration (RDA)"
+      },
+      "period": "2021–2025",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Effect of pre-and post-harvest application of methyl jasmonate and salicylic acid on antioxidant activity and GABA content of ‘Kumato’",
+        "ko": "수확 전후 메틸자스모네이트 및 살리실산 처리가 Kumato 토마토의 항산화 활성과 GABA 함량에 미치는 영향"
+      },
+      "funder": {
+        "en": "the Woo Dang Atheneum Foundation of Kangwon National University",
+        "ko": "the Woo Dang Atheneum Foundation of Kangwon National University"
+      },
+      "period": "2022",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Disease free seed potato production technology transfer and high income enhancement project in Ethiopia",
+        "ko": "에티오피아 무병 씨감자 생산기술 이전 및 소득 증대"
+      },
+      "funder": {
+        "en": "National Research Foundation (NRF) of Korea under Science and Technology support program for developing countries",
+        "ko": "National Research Foundation (NRF) of Korea under Science and Technology support program for developing countries"
+      },
+      "period": "2019–2021",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Studies on the mechanisms to resist chilling injury of peach fruit during the storage at low temperature",
+        "ko": "저온저장 중 복숭아의 저온장해 저항 기작 연구"
+      },
+      "funder": {
+        "en": "National Research Foundation (NRF) of Korea",
+        "ko": "National Research Foundation (NRF) of Korea"
+      },
+      "period": "2019–2021",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Innovation of Capsule type Ripening Regulators to keep the Freshness of Horticultural crops",
+        "ko": "원예산물 신선도 유지를 위한 캡슐형 숙성 조절제 개발"
+      },
+      "funder": {
+        "en": "Rural Development Administration (RDA)",
+        "ko": "Rural Development Administration (RDA)"
+      },
+      "period": "2020–2021",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Study on the qualitative and antioxidative aspects of tomato cultivars grown in Hoengseong county, Korea",
+        "ko": "횡성 재배 토마토 품종의 품질 및 항산화 특성 연구"
+      },
+      "funder": {
+        "en": "Hoengseong county Agricultural Technology Center",
+        "ko": "Hoengseong county Agricultural Technology Center"
+      },
+      "period": "2019–2020",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Active MAP for prolonging the storability and maintain quality of strawberry, cherry tomato and leafy vegetables",
+        "ko": "딸기·방울토마토·엽채류의 품질 유지 및 저장성 연장을 위한 Active MAP"
+      },
+      "funder": {
+        "en": "Rural Development Administration (RDA)",
+        "ko": "Rural Development Administration (RDA)"
+      },
+      "period": "2019–2020",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    },
+    {
+      "title": {
+        "en": "Development of capsule type maturation control agents and online nondestructive screening system for kiwi fruit",
+        "ko": "키위용 캡슐형 숙도 조절제 및 온라인 비파괴 선별 시스템 개발"
+      },
+      "funder": {
+        "en": "Korean Institute of Planning and Evaluation for Technology in Food, Agriculture and Forestry (IPET)",
+        "ko": "Korean Institute of Planning and Evaluation for Technology in Food, Agriculture and Forestry (IPET)"
+      },
+      "period": "2018–2019",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided CV"
+    }
+  ],
+  "awards": [
+    {
+      "date": "2026",
+      "title": {
+        "en": "Outstanding Research Award from Kangwon National University",
+        "ko": "우수연구상 · 강원대학교"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Outstanding Overseas Training Award from National Research Foundation of Korea",
+        "ko": "우수 해외연수상 · 한국연구재단"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Outstanding Research Award from National Research Foundation of Korea",
+        "ko": "우수연구상 · 한국연구재단"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Outstanding Oral Presentation Award from Korean Society of Horticultural Science",
+        "ko": "우수 구두발표상 · 한국원예학회"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Outstanding Oral Presentation Award from Korean Society of Horticultural Science",
+        "ko": "우수 구두발표상 · 한국원예학회"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Participation award of X-Corps Festival from Ministry of Science and ICT",
+        "ko": "X-Corps Festival 장려상 · 과학기술정보통신부"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Golden award of best research from Kangwon National University of X-Corps",
+        "ko": "X-Corps 우수연구 금상 · 강원대학교"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Best paper award from the Korean Society of Food Preservation",
+        "ko": "우수논문상 · 한국식품저장유통학회"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Participation award of thesis academic presentation contest from Kangwon National University of Agriculture and Life Science",
+        "ko": "논문 학술발표 경연대회 장려상 · 강원대학교 농업생명과학대학"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    },
+    {
+      "date": "2019",
+      "title": {
+        "en": "Horticultural evergreen award from Korean Society of Horticultural Science",
+        "ko": "Horticultural Evergreen Award · 한국원예학회"
+      },
+      "description": {
+        "en": "Award title as listed in the researcher’s CV.",
+        "ko": "영문 수상명은 CV 표기를 기준으로 하며 국문은 의미를 옮긴 표현입니다."
+      },
+      "verified": true
+    }
+  ],
+  "activities": [
+    {
+      "date": "2026",
+      "title": {
+        "en": "Comparison and optization of GC-FID analytical methods for triethyl citrate as a non-designated food additive",
+        "ko": "Comparison and optization of GC-FID analytical methods for triethyl citrate as a non-designated food additive"
+      },
+      "description": {
+        "en": "JH Im, X Fu, JW Park, HY Lee, MW Baek, Lee OH · The Korean Society of Food Hygiene ans Safety",
+        "ko": "JH Im, X Fu, JW Park, HY Lee, MW Baek, Lee OH · The Korean Society of Food Hygiene ans Safety"
+      },
+      "verified": true
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Immune-Enhancing Effects of Fermented Noni (Morinda citrifolia) Extract in Raw 264.7 Macrophages",
+        "ko": "Immune-Enhancing Effects of Fermented Noni (Morinda citrifolia) Extract in Raw 264.7 Macrophages"
+      },
+      "description": {
+        "en": "JH Im, HY Lee, YJ Heo, MW Baek, EM Kim, JY Lee, EY Park, DS Lee, IJ La, SI Choi, Lee OH · The Korean Society of Food Science and Nutrition",
+        "ko": "JH Im, HY Lee, YJ Heo, MW Baek, EM Kim, JY Lee, EY Park, DS Lee, IJ La, SI Choi, Lee OH · The Korean Society of Food Science and Nutrition"
+      },
+      "verified": true
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Assessment of Nutrient Profile and Antioxidants Capacity of Dried Noni (Morinda citrifolia L.) Leaves",
+        "ko": "Assessment of Nutrient Profile and Antioxidants Capacity of Dried Noni (Morinda citrifolia L.) Leaves"
+      },
+      "description": {
+        "en": "JW Park, X Fu, TW Song, MW Baek, EM Kim, JY Lee, EY Park, SI Choi, OH Lee · The Korean Society of Food Science and Nutrition",
+        "ko": "JW Park, X Fu, TW Song, MW Baek, EM Kim, JY Lee, EY Park, SI Choi, OH Lee · The Korean Society of Food Science and Nutrition"
+      },
+      "verified": true
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Black Rice and Rice Bran Fermentate Ameliorate Palmitate-Induced Muscle Atrophy in C2C12 Myotubes",
+        "ko": "Black Rice and Rice Bran Fermentate Ameliorate Palmitate-Induced Muscle Atrophy in C2C12 Myotubes"
+      },
+      "description": {
+        "en": "MW Baek, JH Im, X Fu, JS Lim, MH Kim, JW Park, TW Song, SP Kim, OH Lee · The Korean Society of Food Preservation",
+        "ko": "MW Baek, JH Im, X Fu, JS Lim, MH Kim, JW Park, TW Song, SP Kim, OH Lee · The Korean Society of Food Preservation"
+      },
+      "verified": true
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Anti-cancer and anti-allergic effects of Morinda citrifolia L. fruit juice powder",
+        "ko": "Anti-cancer and anti-allergic effects of Morinda citrifolia L. fruit juice powder"
+      },
+      "description": {
+        "en": "JS Lim, JH Im, X Fu, MH Kim, JW Park, MW Baek, OH Lee · The Korean Society of Food Preservation",
+        "ko": "JS Lim, JH Im, X Fu, MH Kim, JW Park, MW Baek, OH Lee · The Korean Society of Food Preservation"
+      },
+      "verified": true
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Protective effects of Chamaecrista nomame (Siebold) H. Ohashi extract against obesity-induced inflammation and insulin resistance",
+        "ko": "Protective effects of Chamaecrista nomame (Siebold) H. Ohashi extract against obesity-induced inflammation and insulin resistance"
+      },
+      "description": {
+        "en": "MH Kim, JH Im, X Fu, JS Lim, JW Park, MW Baek, OH Lee · The Korean Society of Food Preservation",
+        "ko": "MH Kim, JH Im, X Fu, JS Lim, JW Park, MW Baek, OH Lee · The Korean Society of Food Preservation"
+      },
+      "verified": true
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Effects of Sweetener Impregnation Processing in the Quality and Metabolomic Characteristics of Cherry Tomatoes during Storage",
+        "ko": "Effects of Sweetener Impregnation Processing in the Quality and Metabolomic Characteristics of Cherry Tomatoes during Storage"
+      },
+      "description": {
+        "en": "SM Chang, JH Lee, JH Lee, DS Park, MW Baek, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SM Chang, JH Lee, JH Lee, DS Park, MW Baek, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Comprehensive Study on Deastringency of Persimmons under Carbon Dioxide and Ethylene Applications",
+        "ko": "Comprehensive Study on Deastringency of Persimmons under Carbon Dioxide and Ethylene Applications"
+      },
+      "description": {
+        "en": "MW Baek, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "MW Baek, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Postharvest Softening and Quality Attributes of Normal and Split-pit Fruit in ‘Shinbi’ Nectarine",
+        "ko": "Postharvest Softening and Quality Attributes of Normal and Split-pit Fruit in ‘Shinbi’ Nectarine"
+      },
+      "description": {
+        "en": "JH Lee, SM Chang, JH Lee, DS Park, MW Baek, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "JH Lee, SM Chang, JH Lee, DS Park, MW Baek, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Transcriptomic and Quality-Related Responses to Deastringency Treatments in ‘Daebong’ Persimmon",
+        "ko": "Transcriptomic and Quality-Related Responses to Deastringency Treatments in ‘Daebong’ Persimmon"
+      },
+      "description": {
+        "en": "MW Baek, SM Chang,  JH Lee, S Tilahun, DS Park, JH Lee, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "MW Baek, SM Chang,  JH Lee, S Tilahun, DS Park, JH Lee, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Effect of Vacuum-Infused High-Intensity Sweeteners on Quality Attributes of Cherry Tomato",
+        "ko": "Effect of Vacuum-Infused High-Intensity Sweeteners on Quality Attributes of Cherry Tomato"
+      },
+      "description": {
+        "en": "SM Chang, MW Baek, JH Lee, JH Lee, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SM Chang, MW Baek, JH Lee, JH Lee, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Evaluation of Non-Destructive Split-Pit Detection in ‘Shinbi’ Nectarine Using Magnetic Resonance Imaging and Vis/NIR Spectroscopy",
+        "ko": "Evaluation of Non-Destructive Split-Pit Detection in ‘Shinbi’ Nectarine Using Magnetic Resonance Imaging and Vis/NIR Spectroscopy"
+      },
+      "description": {
+        "en": "JH Lee, MW Baek, SM Chang, JH Lee,  HY Shin, S Tilahun, DS Park, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "JH Lee, MW Baek, SM Chang, JH Lee,  HY Shin, S Tilahun, DS Park, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Effect of High CO2 and Ethylene Deastringency Treatments on Targeted Metabolites and Antioxidant Activities in ‘Cheongdo-Bansi’ and ‘Daebong’ Persimmons",
+        "ko": "Effect of High CO2 and Ethylene Deastringency Treatments on Targeted Metabolites and Antioxidant Activities in ‘Cheongdo-Bansi’ and ‘Daebong’ Persimmons"
+      },
+      "description": {
+        "en": "MW Baek, SM Chang, S Tilahun, DS Park, JH Lee, JH Lee, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "MW Baek, SM Chang, S Tilahun, DS Park, JH Lee, JH Lee, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Antioxidant Activity, Targeted Metabolites, and Mineral Composition of Radish Microgreens Grown in a Substrate-free Vertical System and Treated with Preharvest Mthyl Jasmonate",
+        "ko": "Antioxidant Activity, Targeted Metabolites, and Mineral Composition of Radish Microgreens Grown in a Substrate-free Vertical System and Treated with Preharvest Mthyl Jasmonate"
+      },
+      "description": {
+        "en": "S Tilahun, MW Baek, SM Chang, JH Lee, DS Park, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "S Tilahun, MW Baek, SM Chang, JH Lee, DS Park, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Comparison of Bioactive Compound Contents in Brassicaceae Leafy Vegetables as Affected by Preharvest Methyl Jasmonate Concentrations and Cultivation System",
+        "ko": "Comparison of Bioactive Compound Contents in Brassicaceae Leafy Vegetables as Affected by Preharvest Methyl Jasmonate Concentrations and Cultivation System"
+      },
+      "description": {
+        "en": "SM Chang, MW Baek, JH Lee, CE Yeo, S Tilahun, DS Park, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SM Chang, MW Baek, JH Lee, CE Yeo, S Tilahun, DS Park, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Effect of 1-MCP and CO2 Treatments on Quality Changes in ‘Madoka’ Peach Fruit at Different Flesh Temperatures",
+        "ko": "Effect of 1-MCP and CO2 Treatments on Quality Changes in ‘Madoka’ Peach Fruit at Different Flesh Temperatures"
+      },
+      "description": {
+        "en": "JH Lee, S Tilahun, DS Park  MW Baek, SM Chang, JH Lee, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "JH Lee, S Tilahun, DS Park  MW Baek, SM Chang, JH Lee, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2024",
+      "title": {
+        "en": "Deep Learning-Based Optimal Model Selection for Developing a Non-Destructive Split-Pit Detection System in ‘Yongtaek Gold’ Peach",
+        "ko": "Deep Learning-Based Optimal Model Selection for Developing a Non-Destructive Split-Pit Detection System in ‘Yongtaek Gold’ Peach"
+      },
+      "description": {
+        "en": "SM Chang, MW Baek, SH Tae, Tilahun S, DS Park, IG Hwang, GS Lee, CY Mo, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SM Chang, MW Baek, SH Tae, Tilahun S, DS Park, IG Hwang, GS Lee, CY Mo, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2024",
+      "title": {
+        "en": "Effect of Preharvest Methyl Jasmonate Treatment on Metabolites and Antioxidant Activities of Ponytail and Cherry Radish Cultivars",
+        "ko": "Effect of Preharvest Methyl Jasmonate Treatment on Metabolites and Antioxidant Activities of Ponytail and Cherry Radish Cultivars"
+      },
+      "description": {
+        "en": "SH Tae, SM Chang, MW Baek, Tilahun S, DS Park, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SH Tae, SM Chang, MW Baek, Tilahun S, DS Park, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2024",
+      "title": {
+        "en": "Development of Quality and Maturity Prediction Models using Vis/NIR Spectroscopy Based on Stem-Browning in ‘Shine Muscat’ Grape",
+        "ko": "Development of Quality and Maturity Prediction Models using Vis/NIR Spectroscopy Based on Stem-Browning in ‘Shine Muscat’ Grape"
+      },
+      "description": {
+        "en": "SH Tae, IG Hwang, JE Lee, SM Chang, MW Baek, Tilahun S, DS Park, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SH Tae, IG Hwang, JE Lee, SM Chang, MW Baek, Tilahun S, DS Park, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2024",
+      "title": {
+        "en": "Effect of Methyl Jasmonate Treatment on Hydroponically Grown Brassicaceae Cultivars",
+        "ko": "Effect of Methyl Jasmonate Treatment on Hydroponically Grown Brassicaceae Cultivars"
+      },
+      "description": {
+        "en": "SM Chang, Tilahun S, DS Park, MW Baek, JH Lee, SH Tae, JH Lee, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SM Chang, Tilahun S, DS Park, MW Baek, JH Lee, SH Tae, JH Lee, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2024",
+      "title": {
+        "en": "Evaluation of pigment contents, secondary metabolites and antioxidant activities of different tamato cultivars",
+        "ko": "Evaluation of pigment contents, secondary metabolites and antioxidant activities of different tamato cultivars"
+      },
+      "description": {
+        "en": "SH Tae, Tilahun S, DS Park, MW Baek, JH Lee, SM Chang, JH Lee, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SH Tae, Tilahun S, DS Park, MW Baek, JH Lee, SM Chang, JH Lee, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2024",
+      "title": {
+        "en": "Effect of Postharvest Stevia Processing on γ-Aminobutyric Aicd(GABA), Proline Content, and Storability in Cherry Tomato",
+        "ko": "Effect of Postharvest Stevia Processing on γ-Aminobutyric Aicd(GABA), Proline Content, and Storability in Cherry Tomato"
+      },
+      "description": {
+        "en": "SH Tae, Tilahun S, DS Park, MW Baek, JH Lee, SM Chang, JH Lee, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SH Tae, Tilahun S, DS Park, MW Baek, JH Lee, SM Chang, JH Lee, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Prediction of level of astringency and quality parameters in persimmons from visible and near-infrared spectroscopy",
+        "ko": "Prediction of level of astringency and quality parameters in persimmons from visible and near-infrared spectroscopy"
+      },
+      "description": {
+        "en": "MW Baek, Tilahun S, CS Jeong · American Society for Horticultural Science",
+        "ko": "MW Baek, Tilahun S, CS Jeong · American Society for Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Preharvest Methyl Jasmonate Treatment Affects the Yield, Minerals Profile, Metabolites, and Antioxidant Activities of Radish Microgreens Produced without Substrate",
+        "ko": "Preharvest Methyl Jasmonate Treatment Affects the Yield, Minerals Profile, Metabolites, and Antioxidant Activities of Radish Microgreens Produced without Substrate"
+      },
+      "description": {
+        "en": "MW Baek, Tilahun S, JH Lee, SH Tae, SM Chang, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "MW Baek, Tilahun S, JH Lee, SH Tae, SM Chang, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Development of Sweet Potato Chilling Injury Prediction Model using VIS-NIR Spectral Sensor",
+        "ko": "Development of Sweet Potato Chilling Injury Prediction Model using VIS-NIR Spectral Sensor"
+      },
+      "description": {
+        "en": "JH Lee, Tilahun S, HR Choi, MW Baek, SH Tae, SM Chang, IG Hwang, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "JH Lee, Tilahun S, HR Choi, MW Baek, SH Tae, SM Chang, IG Hwang, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Effect of Exogenous Ethylene Treatment on Fruit Quality in Red Kiwifruit Cultivars for High-quality Ripened Fruit Distribution",
+        "ko": "Effect of Exogenous Ethylene Treatment on Fruit Quality in Red Kiwifruit Cultivars for High-quality Ripened Fruit Distribution"
+      },
+      "description": {
+        "en": "SH Tae, Tilahun S, MW Baek, JH Lee, SM Chang, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SH Tae, Tilahun S, MW Baek, JH Lee, SM Chang, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Preharvest Methyl Jasmonate and Salicylic Acid Treatments Improve the Nutritional Qualities and Postharvest Storability of Tomato",
+        "ko": "Preharvest Methyl Jasmonate and Salicylic Acid Treatments Improve the Nutritional Qualities and Postharvest Storability of Tomato"
+      },
+      "description": {
+        "en": "MW Baek, Tilahun S, HR Choi, JH Lee, SH Tae, SM Chang, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "MW Baek, Tilahun S, HR Choi, JH Lee, SH Tae, SM Chang, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Comparison of Growth, Yield and CBD Content of HEMP in open Ground Cultivation by Planting Period",
+        "ko": "Comparison of Growth, Yield and CBD Content of HEMP in open Ground Cultivation by Planting Period"
+      },
+      "description": {
+        "en": "JH Lee, JM Baek, MW Baek, ES Choi, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "JH Lee, JM Baek, MW Baek, ES Choi, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "The Possibility of Double Cropping of HEMP on Green House Cultivation and the effect of Methyl Jasmoante and Salicylic Acid Treatment on CBD Content",
+        "ko": "The Possibility of Double Cropping of HEMP on Green House Cultivation and the effect of Methyl Jasmoante and Salicylic Acid Treatment on CBD Content"
+      },
+      "description": {
+        "en": "JH Lee, JM Baek, MW Baek, ES Choi, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "JH Lee, JM Baek, MW Baek, ES Choi, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Effect of 1-MCP Treatment on Red Kiwifruit Cultivars during Long-term Cold Storage",
+        "ko": "Effect of 1-MCP Treatment on Red Kiwifruit Cultivars during Long-term Cold Storage"
+      },
+      "description": {
+        "en": "SH Tae, Tilahun S, MW Baek, JH Lee, SM Chang, CS Jeong · Korean Society of Horticultural Science",
+        "ko": "SH Tae, Tilahun S, MW Baek, JH Lee, SM Chang, CS Jeong · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Tomato maturity classification by combining PLS-DA model and hyperspectral fluorescence imaging technology",
+        "ko": "Tomato maturity classification by combining PLS-DA model and hyperspectral fluorescence imaging technology"
+      },
+      "description": {
+        "en": "BY Lee, MW Baek, DJ Song, MJ Kim, CS Jeong, CY Mo · International conference on near infrared spectroscopy.",
+        "ko": "BY Lee, MW Baek, DJ Song, MJ Kim, CS Jeong, CY Mo · International conference on near infrared spectroscopy."
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Deep learning model for tomato maturity classification using Vis-NIR hyperspectral imaging",
+        "ko": "Deep learning model for tomato maturity classification using Vis-NIR hyperspectral imaging"
+      },
+      "description": {
+        "en": "BY Lee, MW Baek, DJ Song, MJ Kim, SW Chun, CS Jeong, CY Mo · Korean Society for Agricultural Machinery",
+        "ko": "BY Lee, MW Baek, DJ Song, MJ Kim, SW Chun, CS Jeong, CY Mo · Korean Society for Agricultural Machinery"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Tomato internal quality prediction using Vis-NIR hyperspectral imaging",
+        "ko": "Tomato internal quality prediction using Vis-NIR hyperspectral imaging"
+      },
+      "description": {
+        "en": "BY Lee, MW Baek, MJ Kim, CS Jeong, CY Mo · Korean Society for Agricultural Machinery",
+        "ko": "BY Lee, MW Baek, MJ Kim, CS Jeong, CY Mo · Korean Society for Agricultural Machinery"
+      },
+      "verified": true
+    },
+    {
+      "date": "2022",
+      "title": {
+        "en": "Changes in Ripening Quality, Secondary Metabolites and Antioxidant Activities of'Kumato'Tomato during Cool Storage with Methyl Jasmonate and Salicylic Acid Treatment",
+        "ko": "Changes in Ripening Quality, Secondary Metabolites and Antioxidant Activities of'Kumato'Tomato during Cool Storage with Methyl Jasmonate and Salicylic Acid Treatment"
+      },
+      "description": {
+        "en": "MW Baek, Tilahun S, Choi HR, Jeong CS · American Society for Horticultural Science",
+        "ko": "MW Baek, Tilahun S, Choi HR, Jeong CS · American Society for Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2022",
+      "title": {
+        "en": "Changes in Postharvest Physicochemical, Metabolites, Antioxidant Activities, and Ripening and Stress-related Genes of Kiwifruit Cultivars during Long-term Cool Storage. American Society of Horticultural Science",
+        "ko": "Changes in Postharvest Physicochemical, Metabolites, Antioxidant Activities, and Ripening and Stress-related Genes of Kiwifruit Cultivars during Long-term Cool Storage. American Society of Horticultural Science"
+      },
+      "description": {
+        "en": "Choi HR, Tilahun S, MW Baek, Jeong CS · ",
+        "ko": "Choi HR, Tilahun S, MW Baek, Jeong CS · "
+      },
+      "verified": true
+    },
+    {
+      "date": "2022",
+      "title": {
+        "en": "A study on maturity determination of tomato using Vis-NIR hyperspectral imaging",
+        "ko": "A study on maturity determination of tomato using Vis-NIR hyperspectral imaging"
+      },
+      "description": {
+        "en": "BY Lee, MW Baek, JH Lee, YJ Kim, JY Sin, WH Yu, DJ Song, MJ Kim, SW Chun, CY Mo · Korean Society for Agricultural Machinery",
+        "ko": "BY Lee, MW Baek, JH Lee, YJ Kim, JY Sin, WH Yu, DJ Song, MJ Kim, SW Chun, CY Mo · Korean Society for Agricultural Machinery"
+      },
+      "verified": true
+    },
+    {
+      "date": "2021",
+      "title": {
+        "en": "Effect of Preharvest Methyl Jasmonate and Salicylic Acid Treatment Increased the Antioxidant activity and γ-Aminobutyric Acid(GABA) content Tomato Fruit",
+        "ko": "Effect of Preharvest Methyl Jasmonate and Salicylic Acid Treatment Increased the Antioxidant activity and γ-Aminobutyric Acid(GABA) content Tomato Fruit"
+      },
+      "description": {
+        "en": "MW Baek, Choi HR, Lee HC, Park SJ, Tilahun S, Jeong CS · Korean Society of Horticultural Science",
+        "ko": "MW Baek, Choi HR, Lee HC, Park SJ, Tilahun S, Jeong CS · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2021",
+      "title": {
+        "en": "Metabolomic Profiling and Antioxidant Activity of ‘Hayward’ and ‘Haegeum’ Kiwifruit Cultivars Following Exogenous Ethylene Treatment",
+        "ko": "Metabolomic Profiling and Antioxidant Activity of ‘Hayward’ and ‘Haegeum’ Kiwifruit Cultivars Following Exogenous Ethylene Treatment"
+      },
+      "description": {
+        "en": "Choi HR, MW Baek, Lee HC, Park SJ, Tilahun S, Jeong CS · Korean Society of Horticultural Science",
+        "ko": "Choi HR, MW Baek, Lee HC, Park SJ, Tilahun S, Jeong CS · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2021",
+      "title": {
+        "en": "Transcriptome Analysis and Characteristics of Fruit Quality of Pre-Storage 1-MCP and High CO₂-treated ‘Madoka’ Peach Fruit during Cold Storage",
+        "ko": "Transcriptome Analysis and Characteristics of Fruit Quality of Pre-Storage 1-MCP and High CO₂-treated ‘Madoka’ Peach Fruit during Cold Storage"
+      },
+      "description": {
+        "en": "Jeong MJ, Choi HR, Baek MW, Lee HC, Choi JH, Jeong CS, Tilahun S · Korean Society of Horticultural Science",
+        "ko": "Jeong MJ, Choi HR, Baek MW, Lee HC, Choi JH, Jeong CS, Tilahun S · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2021",
+      "title": {
+        "en": "Effects of MAP film Types and Exogenous Ethylene Treatment on the removal astringency of ‘Daebong’, ‘Cheongdo-Bansi’ Astringent-Persimmon Cultivars",
+        "ko": "Effects of MAP film Types and Exogenous Ethylene Treatment on the removal astringency of ‘Daebong’, ‘Cheongdo-Bansi’ Astringent-Persimmon Cultivars"
+      },
+      "description": {
+        "en": "Lee HC, Tilahun S, Choi HR, Baek MW, Park SJ, Jeong CS · Korean Society of Horticultural Science",
+        "ko": "Lee HC, Tilahun S, Choi HR, Baek MW, Park SJ, Jeong CS · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2021",
+      "title": {
+        "en": "Effect of MAP Films on the Quality and Storability of ‘Hass’ Avocado",
+        "ko": "Effect of MAP Films on the Quality and Storability of ‘Hass’ Avocado"
+      },
+      "description": {
+        "en": "Lee HC, Tilahun S, Choi HR, Baek MW, Jeong CS · Korean Society of Horticultural Science",
+        "ko": "Lee HC, Tilahun S, Choi HR, Baek MW, Jeong CS · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2021",
+      "title": {
+        "en": "Improvement of the Packaging Methods to Boost the Marketability of Banana Fruit",
+        "ko": "Improvement of the Packaging Methods to Boost the Marketability of Banana Fruit"
+      },
+      "description": {
+        "en": "Baek MW, Tilahun S, Choi HR, Lee HC, Jeong CS · Korean Society of Horticultural Science",
+        "ko": "Baek MW, Tilahun S, Choi HR, Lee HC, Jeong CS · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2021",
+      "title": {
+        "en": "Effects of MAP Film Types and Exogenous Ethylene Treatment on the Ripening Quality of ‘Hayward’ and ‘Haegeum’ Kiwifruit Cultivars",
+        "ko": "Effects of MAP Film Types and Exogenous Ethylene Treatment on the Ripening Quality of ‘Hayward’ and ‘Haegeum’ Kiwifruit Cultivars"
+      },
+      "description": {
+        "en": "Choi HR, Baek MW, Lee HC, Park DS, Jeong CS, Tilahun S · Korean Society of Horticultural Science",
+        "ko": "Choi HR, Baek MW, Lee HC, Park DS, Jeong CS, Tilahun S · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Transcriptome Analysis of ‘Haegeum’Gold Kiwifruit Following Ethylene Treatment to Improve Postharvest Ripening Quality",
+        "ko": "Transcriptome Analysis of ‘Haegeum’Gold Kiwifruit Following Ethylene Treatment to Improve Postharvest Ripening Quality"
+      },
+      "description": {
+        "en": "Choi HR, Tilahun S, Baek MW, Lee HC, Jeong CS · Korean Society of Horticultural Science",
+        "ko": "Choi HR, Tilahun S, Baek MW, Lee HC, Jeong CS · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Preharvest Methyl Jasmonate Treatment Increased the Glucosinolates Content and Antioxidant Activity of Bok choy (Brassica rapa subsp. Chinensis)",
+        "ko": "Preharvest Methyl Jasmonate Treatment Increased the Glucosinolates Content and Antioxidant Activity of Bok choy (Brassica rapa subsp. Chinensis)"
+      },
+      "description": {
+        "en": "Baek MW, Tilahun S, Choi HR, Choi SI, Xionggao Han, Jang GW, Kwon HY, Choi YE, Men Xiao, Lee OH, Jeong CS · Korean Society of Horticultural Science",
+        "ko": "Baek MW, Tilahun S, Choi HR, Choi SI, Xionggao Han, Jang GW, Kwon HY, Choi YE, Men Xiao, Lee OH, Jeong CS · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Genome-wide transcriptome analysis of 'Matoka' Peach fruit stored at low temperature following 1-MCP and high-CO2 treatment to improve postharvest physiological characteristics and chilling injury",
+        "ko": "Genome-wide transcriptome analysis of 'Matoka' Peach fruit stored at low temperature following 1-MCP and high-CO2 treatment to improve postharvest physiological characteristics and chilling injury"
+      },
+      "description": {
+        "en": "Baek MW, Tilahun S, Choi HR, Jeong CS · The Korean Society of Food Preservation",
+        "ko": "Baek MW, Tilahun S, Choi HR, Jeong CS · The Korean Society of Food Preservation"
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Improvement of the Packaging Methods to Boost the Marketability of Export Strawberries",
+        "ko": "Improvement of the Packaging Methods to Boost the Marketability of Export Strawberries"
+      },
+      "description": {
+        "en": "Baek MW, Tilahun S, Lee JS, Jeong CS · The Korean Society of Food Preservation",
+        "ko": "Baek MW, Tilahun S, Lee JS, Jeong CS · The Korean Society of Food Preservation"
+      },
+      "verified": true
+    },
+    {
+      "date": "2019",
+      "title": {
+        "en": "Effects of Harvest Time on Storability and Ripening Quality of ‘Gold’ Kiwifruit",
+        "ko": "Effects of Harvest Time on Storability and Ripening Quality of ‘Gold’ Kiwifruit"
+      },
+      "description": {
+        "en": "Choi HR, Tilahun S, Lee YM, Choi JH, Baek MW, Lee MS, Jeong CS · Korean Society of Horticultural Science",
+        "ko": "Choi HR, Tilahun S, Lee YM, Choi JH, Baek MW, Lee MS, Jeong CS · Korean Society of Horticultural Science"
+      },
+      "verified": true
+    },
+    {
+      "date": "2023–2026",
+      "title": {
+        "en": "BK21 FOUR scholarship, National Research Foundation of Korea",
+        "ko": "BK21 FOUR 장학 지원 · 한국연구재단"
+      },
+      "description": {
+        "en": "Training, qualification, or scholarship listed in the CV.",
+        "ko": "CV에 기재된 교육·자격·장학 이력"
+      },
+      "verified": true
+    },
+    {
+      "date": "2021–2023",
+      "title": {
+        "en": "BK21 FOUR scholarship, National Research Foundation of Korea",
+        "ko": "BK21 FOUR 장학 지원 · 한국연구재단"
+      },
+      "description": {
+        "en": "Training, qualification, or scholarship listed in the CV.",
+        "ko": "CV에 기재된 교육·자격·장학 이력"
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "National Excellence Scholarship in Science and Engineering, Korea Student Aid Foundation",
+        "ko": "국가우수장학금(이공계) · 한국장학재단"
+      },
+      "description": {
+        "en": "Training, qualification, or scholarship listed in the CV.",
+        "ko": "CV에 기재된 교육·자격·장학 이력"
+      },
+      "verified": true
+    },
+    {
+      "date": "2021",
+      "title": {
+        "en": "Student Start-up Promising Team 300 program",
+        "ko": "학생 창업유망팀 300 프로그램"
+      },
+      "description": {
+        "en": "Training, qualification, or scholarship listed in the CV.",
+        "ko": "CV에 기재된 교육·자격·장학 이력"
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Student Start-up Promising Team 300 program",
+        "ko": "학생 창업유망팀 300 프로그램"
+      },
+      "description": {
+        "en": "Training, qualification, or scholarship listed in the CV.",
+        "ko": "CV에 기재된 교육·자격·장학 이력"
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Professional Agricultural Manager Course, Kangwon National University",
+        "ko": "전문농업경영인 과정 · 강원대학교"
+      },
+      "description": {
+        "en": "Training, qualification, or scholarship listed in the CV.",
+        "ko": "CV에 기재된 교육·자격·장학 이력"
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "Hygiene license, Ministry of Health and Welfare",
+        "ko": "위생사 면허 · 보건복지부"
+      },
+      "description": {
+        "en": "Training, qualification, or scholarship listed in the CV.",
+        "ko": "CV에 기재된 교육·자격·장학 이력"
+      },
+      "verified": true
+    },
+    {
+      "date": "2020",
+      "title": {
+        "en": "HACCP Team Leader Course",
+        "ko": "HACCP 팀장 교육과정"
+      },
+      "description": {
+        "en": "Training, qualification, or scholarship listed in the CV.",
+        "ko": "CV에 기재된 교육·자격·장학 이력"
+      },
+      "verified": true
+    }
+  ],
+  "gallery": [],
+  "news": [],
+  "settings": {
+    "url": "https://k-fruits.github.io/",
+    "updated": "2026-12-17"
+  }
 }
