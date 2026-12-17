@@ -1189,252 +1189,48 @@
   "projects": [
     {
       "title": {
+        "en": "Establishment of a Hub for Developing and Commercializing Functional Biomaterials Tailored to Gangwon Companies’ Needs through AI Design and Automated Experiments",
+        "ko": "AI 설계·자동화 실험 기반 강원 기업수요 맞춤형 기능성바이오소재 개발·사업화 허브 구축"
+      },
+      "funder": {
+        "en": "INNOPOLIS Foundation",
+        "ko": "연구개발특구진흥재단"
+      },
+      "period": "2026–2027",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "",
+        "ko": ""
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "ongoing",
+      "verified": true,
+      "source": "Researcher-provided Korean CV, 2026-12-17"
+    },
+    {
+      "title": {
         "en": "Review of the Usefulness of Improving Metabolic Diseases for the Sustainable Utilization of Medicinal Plant Resources",
-        "ko": "약용식물자원의 지속 가능한 활용을 위한 대사질환 개선 유용성 검토"
+        "ko": "생약자원의 지속 활용을 위한 대사질환 개선 유용성 검토"
       },
       "funder": {
-        "en": "National Institute of Food and Drug Safety Evaluation",
-        "ko": "National Institute of Food and Drug Safety Evaluation"
+        "en": "Ministry of Food and Drug Safety",
+        "ko": "식품의약품안전처"
       },
       "period": "2026",
-      "institution": {
-        "en": "",
-        "ko": ""
-      },
-      "role": {
-        "en": "Participating researcher",
-        "ko": "참여연구원"
-      },
-      "goal": {
-        "en": "",
-        "ko": ""
-      },
-      "description": {
-        "en": "",
-        "ko": ""
-      },
-      "outcomes": {
-        "en": "",
-        "ko": ""
-      },
-      "status": "listed",
-      "verified": true,
-      "source": "Researcher-provided CV"
-    },
-    {
-      "title": {
-        "en": "Optimization Study of Fermented Turmeric Extract (Curcumin)",
-        "ko": "발효 강황 추출물(커큐민) 최적화 연구"
-      },
-      "funder": {
-        "en": "Atomyorot Co., Ltd and NSTBio Co., Ltd",
-        "ko": "Atomyorot Co., Ltd and NSTBio Co., Ltd"
-      },
-      "period": "2026–2027",
-      "institution": {
-        "en": "",
-        "ko": ""
-      },
-      "role": {
-        "en": "Participating researcher",
-        "ko": "참여연구원"
-      },
-      "goal": {
-        "en": "",
-        "ko": ""
-      },
-      "description": {
-        "en": "",
-        "ko": ""
-      },
-      "outcomes": {
-        "en": "",
-        "ko": ""
-      },
-      "status": "listed",
-      "verified": true,
-      "source": "Researcher-provided CV"
-    },
-    {
-      "title": {
-        "en": "Verification of the Immune-Enhancing Synergistic Effects of Fermented Noni and Hemohim",
-        "ko": "발효 노니와 HemoHIM의 면역 증진 상승효과 검증"
-      },
-      "funder": {
-        "en": "Atomyorot Co., Ltd and NSTBio Co., Ltd",
-        "ko": "Atomyorot Co., Ltd and NSTBio Co., Ltd"
-      },
-      "period": "2026–2027",
-      "institution": {
-        "en": "",
-        "ko": ""
-      },
-      "role": {
-        "en": "Participating researcher",
-        "ko": "참여연구원"
-      },
-      "goal": {
-        "en": "",
-        "ko": ""
-      },
-      "description": {
-        "en": "",
-        "ko": ""
-      },
-      "outcomes": {
-        "en": "",
-        "ko": ""
-      },
-      "status": "listed",
-      "verified": true,
-      "source": "Researcher-provided CV"
-    },
-    {
-      "title": {
-        "en": "Evaluation of Quality Changes and Shelf Stability of Wax Gourd (Benincasa hispida) During Postharvest Storage",
-        "ko": "동아의 수확 후 저장 중 품질 변화 및 저장 안정성 평가"
-      },
-      "funder": {
-        "en": "Haram Co., Ltd",
-        "ko": "Haram Co., Ltd"
-      },
-      "period": "2026–2027",
-      "institution": {
-        "en": "",
-        "ko": ""
-      },
-      "role": {
-        "en": "Participating researcher",
-        "ko": "참여연구원"
-      },
-      "goal": {
-        "en": "",
-        "ko": ""
-      },
-      "description": {
-        "en": "",
-        "ko": ""
-      },
-      "outcomes": {
-        "en": "",
-        "ko": ""
-      },
-      "status": "listed",
-      "verified": true,
-      "source": "Researcher-provided CV"
-    },
-    {
-      "title": {
-        "en": "Component Analysis and Functional Evaluation of Fermented Noni Leaves by Process",
-        "ko": "공정별 발효 노니잎 성분 분석 및 기능성 평가"
-      },
-      "funder": {
-        "en": "NSTBio Co., Ltd",
-        "ko": "NSTBio Co., Ltd"
-      },
-      "period": "2026–2027",
-      "institution": {
-        "en": "",
-        "ko": ""
-      },
-      "role": {
-        "en": "Participating researcher",
-        "ko": "참여연구원"
-      },
-      "goal": {
-        "en": "",
-        "ko": ""
-      },
-      "description": {
-        "en": "",
-        "ko": ""
-      },
-      "outcomes": {
-        "en": "",
-        "ko": ""
-      },
-      "status": "listed",
-      "verified": true,
-      "source": "Researcher-provided CV"
-    },
-    {
-      "title": {
-        "en": "Evaluation of the Immune-Enhancing Effects of Fermented Noni Extract",
-        "ko": "발효 노니 추출물의 면역 증진 효과 평가"
-      },
-      "funder": {
-        "en": "Atomyorot Co., Ltd and NSTBio Co., Ltd",
-        "ko": "Atomyorot Co., Ltd and NSTBio Co., Ltd"
-      },
-      "period": "2026",
-      "institution": {
-        "en": "",
-        "ko": ""
-      },
-      "role": {
-        "en": "Participating researcher",
-        "ko": "참여연구원"
-      },
-      "goal": {
-        "en": "",
-        "ko": ""
-      },
-      "description": {
-        "en": "",
-        "ko": ""
-      },
-      "outcomes": {
-        "en": "",
-        "ko": ""
-      },
-      "status": "listed",
-      "verified": true,
-      "source": "Researcher-provided CV"
-    },
-    {
-      "title": {
-        "en": "Functional materials based on upcycling of domestic rice by-products Proven effectiveness of strength improvement for export-oriented products",
-        "ko": "국내 쌀 부산물 업사이클링 기능성 소재의 수출 지향 제품 근력 개선 효능 검증"
-      },
-      "funder": {
-        "en": "2026 Collaborative R&BD Program of the Food Industry Promotional Agency of Korea",
-        "ko": "2026 Collaborative R&BD Program of the Food Industry Promotional Agency of Korea"
-      },
-      "period": "2026",
-      "institution": {
-        "en": "",
-        "ko": ""
-      },
-      "role": {
-        "en": "Participating researcher",
-        "ko": "참여연구원"
-      },
-      "goal": {
-        "en": "",
-        "ko": ""
-      },
-      "description": {
-        "en": "",
-        "ko": ""
-      },
-      "outcomes": {
-        "en": "",
-        "ko": ""
-      },
-      "status": "listed",
-      "verified": true,
-      "source": "Researcher-provided CV"
-    },
-    {
-      "title": {
-        "en": "Development of digital-based non-destructive astringency removal prediction and technologies in persimmons",
-        "ko": "디지털 기반 감의 비파괴 탈삽 예측 및 기술 개발"
-      },
-      "funder": {
-        "en": "National Research Foundation (NRF) of Korea",
-        "ko": "National Research Foundation (NRF) of Korea"
-      },
-      "period": "2023–2025",
       "institution": {
         "en": "",
         "ko": ""
@@ -1457,16 +1253,254 @@
       },
       "status": "completed",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17"
+    },
+    {
+      "title": {
+        "en": "Optimization Study of Fermented Turmeric Extract (Curcumin)",
+        "ko": "발효 강황 추출물(커큐민)의 최적화 연구"
+      },
+      "funder": {
+        "en": "Atomyorot Co., Ltd and NSTBio Co., Ltd",
+        "ko": "㈜애터미오롯, ㈜엔에스티바이오"
+      },
+      "period": "2026–2027",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "ongoing",
+      "verified": true,
+      "source": "Researcher-provided Korean CV, 2026-12-17"
+    },
+    {
+      "title": {
+        "en": "Verification of the Immune-Enhancing Synergistic Effects of Fermented Noni and Hemohim",
+        "ko": "발효노니 및 헤모힘의 면역증진 시너지 효과 검증"
+      },
+      "funder": {
+        "en": "Atomyorot Co., Ltd and NSTBio Co., Ltd",
+        "ko": "㈜애터미오롯, ㈜엔에스티바이오"
+      },
+      "period": "2026–2027",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "ongoing",
+      "verified": true,
+      "source": "Researcher-provided Korean CV, 2026-12-17"
+    },
+    {
+      "title": {
+        "en": "Evaluation of Quality Changes and Shelf Stability of Wax Gourd (Benincasa hispida) During Postharvest Storage",
+        "ko": "동과의 수확후 저장 중 품질 변화 및 저장성 평가"
+      },
+      "funder": {
+        "en": "Haram Co., Ltd",
+        "ko": "㈜하람"
+      },
+      "period": "2026–2027",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "ongoing",
+      "verified": true,
+      "source": "Researcher-provided Korean CV, 2026-12-17"
+    },
+    {
+      "title": {
+        "en": "Component Analysis and Functional Evaluation of Fermented Noni Leaves by Process",
+        "ko": "발효 노니 잎의 공정별 성분 분석 및 기능성평가 연구"
+      },
+      "funder": {
+        "en": "NSTBio Co., Ltd",
+        "ko": "㈜엔에스티바이오"
+      },
+      "period": "2026–2027",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "ongoing",
+      "verified": true,
+      "source": "Researcher-provided Korean CV, 2026-12-17"
+    },
+    {
+      "title": {
+        "en": "Evaluation of the Immune-Enhancing Effects of Fermented Noni Extract",
+        "ko": "발효노니추출물의 면역증진 효능평가"
+      },
+      "funder": {
+        "en": "Atomyorot Co., Ltd and NSTBio Co., Ltd",
+        "ko": "㈜애터미오롯, ㈜엔에스티바이오"
+      },
+      "period": "2026",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "ongoing",
+      "verified": true,
+      "source": "Researcher-provided Korean CV, 2026-12-17"
+    },
+    {
+      "title": {
+        "en": "Functional materials based on upcycling of domestic rice by-products Proven effectiveness of strength improvement for export-oriented products",
+        "ko": "국산 쌀 부산물 업사이클링 기반 기능성 소재의 수출 지향 제품 적용을 위한 기능성 유효성 입증"
+      },
+      "funder": {
+        "en": "Korea Food Industry Cluster Promotion Agency; STR Biotech Co., Ltd.",
+        "ko": "한국식품산업클러스터진흥원, ㈜STR바이오텍"
+      },
+      "period": "2026",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided Korean CV, 2026-12-17"
+    },
+    {
+      "title": {
+        "en": "Development of digital-based non-destructive astringency removal prediction and technologies in persimmons",
+        "ko": "디지털 기반 떫은감의 비파괴 탈삽 판정 예측 기술 개발"
+      },
+      "funder": {
+        "en": "National Research Foundation (NRF) of Korea",
+        "ko": "한국연구재단"
+      },
+      "period": "2023–2026",
+      "institution": {
+        "en": "",
+        "ko": ""
+      },
+      "role": {
+        "en": "Participating researcher",
+        "ko": "참여연구원"
+      },
+      "goal": {
+        "en": "",
+        "ko": ""
+      },
+      "description": {
+        "en": "",
+        "ko": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ko": ""
+      },
+      "status": "completed",
+      "verified": true,
+      "source": "Researcher-provided Korean CV, 2026-12-17"
     },
     {
       "title": {
         "en": "Development of highly functional tomato production technology containing GABA and stevia",
-        "ko": "GABA 및 스테비아 함유 고기능성 토마토 생산 기술 개발"
+        "ko": "가바 및 스테비아를 함유한 고기능성 토마토 생산 기술 개발"
       },
       "funder": {
         "en": "National Research Foundation (NRF) of Korea",
-        "ko": "National Research Foundation (NRF) of Korea"
+        "ko": "한국연구재단"
       },
       "period": "2023–2024",
       "institution": {
@@ -1491,18 +1525,18 @@
       },
       "status": "completed",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17"
     },
     {
       "title": {
         "en": "The development of AI-based fresh fruit and vegetable quality determination technology",
-        "ko": "AI 기반 신선 청과물 품질 판정 기술 개발"
+        "ko": "인공지능 기반 신선 과채류의 품질 판정 기술 개발"
       },
       "funder": {
-        "en": "Rural Development Administration (RDA)",
-        "ko": "Rural Development Administration (RDA)"
+        "en": "Korean Institute of Planning and Evaluation for Technology in Food, Agriculture and Forestry (IPET)",
+        "ko": "농림식품기술기획평가원"
       },
-      "period": "2021–2025",
+      "period": "2021–2026",
       "institution": {
         "en": "",
         "ko": ""
@@ -1523,9 +1557,9 @@
         "en": "",
         "ko": ""
       },
-      "status": "completed",
+      "status": "ongoing",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17"
     },
     {
       "title": {
@@ -1534,7 +1568,7 @@
       },
       "funder": {
         "en": "the Woo Dang Atheneum Foundation of Kangwon National University",
-        "ko": "the Woo Dang Atheneum Foundation of Kangwon National University"
+        "ko": "(재)강원대학교발전기금재단"
       },
       "period": "2022",
       "institution": {
@@ -1559,16 +1593,16 @@
       },
       "status": "completed",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17; title retained from previously supplied CV because the Korean CV title is blank"
     },
     {
       "title": {
         "en": "Disease free seed potato production technology transfer and high income enhancement project in Ethiopia",
-        "ko": "에티오피아 무병 씨감자 생산기술 이전 및 소득 증대"
+        "ko": "에티오피아 무병 씨감자 생산기술 이전 및 보급에 따른 농가 고소득 향상 사업"
       },
       "funder": {
         "en": "National Research Foundation (NRF) of Korea under Science and Technology support program for developing countries",
-        "ko": "National Research Foundation (NRF) of Korea under Science and Technology support program for developing countries"
+        "ko": "한국연구재단"
       },
       "period": "2019–2021",
       "institution": {
@@ -1593,16 +1627,16 @@
       },
       "status": "completed",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17"
     },
     {
       "title": {
         "en": "Studies on the mechanisms to resist chilling injury of peach fruit during the storage at low temperature",
-        "ko": "저온저장 중 복숭아의 저온장해 저항 기작 연구"
+        "ko": "복숭아 후숙 지연을 위한 저온저장시 저온장해 저항성 기작 연구"
       },
       "funder": {
         "en": "National Research Foundation (NRF) of Korea",
-        "ko": "National Research Foundation (NRF) of Korea"
+        "ko": "한국연구재단"
       },
       "period": "2019–2021",
       "institution": {
@@ -1627,16 +1661,16 @@
       },
       "status": "completed",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17"
     },
     {
       "title": {
         "en": "Innovation of Capsule type Ripening Regulators to keep the Freshness of Horticultural crops",
-        "ko": "원예산물 신선도 유지를 위한 캡슐형 숙성 조절제 개발"
+        "ko": "원예산물 신선도 유지 유통을 위한 capsule형 숙기조절제 제품화 개발"
       },
       "funder": {
-        "en": "Rural Development Administration (RDA)",
-        "ko": "Rural Development Administration (RDA)"
+        "en": "Korean Institute of Planning and Evaluation for Technology in Food, Agriculture and Forestry (IPET)",
+        "ko": "농림식품기술기획평가원"
       },
       "period": "2020–2021",
       "institution": {
@@ -1661,7 +1695,7 @@
       },
       "status": "completed",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17"
     },
     {
       "title": {
@@ -1670,7 +1704,7 @@
       },
       "funder": {
         "en": "Hoengseong county Agricultural Technology Center",
-        "ko": "Hoengseong county Agricultural Technology Center"
+        "ko": "횡성군농업기술센터"
       },
       "period": "2019–2020",
       "institution": {
@@ -1695,7 +1729,7 @@
       },
       "status": "completed",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17; title retained from previously supplied CV because the Korean CV title is blank"
     },
     {
       "title": {
@@ -1703,8 +1737,8 @@
         "ko": "딸기·방울토마토·엽채류의 품질 유지 및 저장성 연장을 위한 Active MAP"
       },
       "funder": {
-        "en": "Rural Development Administration (RDA)",
-        "ko": "Rural Development Administration (RDA)"
+        "en": "National Institute of Horticultural and Herbal Science",
+        "ko": "국립원예특작과학원"
       },
       "period": "2019–2020",
       "institution": {
@@ -1729,16 +1763,16 @@
       },
       "status": "completed",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17; title retained from previously supplied CV because the Korean CV title is blank"
     },
     {
       "title": {
         "en": "Development of capsule type maturation control agents and online nondestructive screening system for kiwi fruit",
-        "ko": "키위용 캡슐형 숙도 조절제 및 온라인 비파괴 선별 시스템 개발"
+        "ko": "참다래의 캡슐형 숙기조절제 및 비파괴 후숙과 선별 시스템 개발"
       },
       "funder": {
         "en": "Korean Institute of Planning and Evaluation for Technology in Food, Agriculture and Forestry (IPET)",
-        "ko": "Korean Institute of Planning and Evaluation for Technology in Food, Agriculture and Forestry (IPET)"
+        "ko": "농림식품기술기획평가원"
       },
       "period": "2018–2019",
       "institution": {
@@ -1763,7 +1797,7 @@
       },
       "status": "completed",
       "verified": true,
-      "source": "Researcher-provided CV"
+      "source": "Researcher-provided Korean CV, 2026-12-17"
     }
   ],
   "awards": [
